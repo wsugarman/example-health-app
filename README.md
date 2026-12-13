@@ -118,8 +118,13 @@ scripts/                doctor, data validation, code review setup
 | `npm run build` / `start`   | Production build, then serve it                                             |
 | `npm run setup:code-review` | Turn on automatic Copilot code review for pull requests (repository admins) |
 
-Optional settings go in a `.env` file. See [`.env.example`](.env.example) for `PORT`,
-`ASSISTANT_PROVIDER` (`auto`, `copilot`, or `demo`), and `COPILOT_MODEL`.
+Optional settings go in a `.env` file. See [`.env.example`](.env.example) for `PORT`, `HOST`,
+`ALLOWED_HOSTS`, `ASSISTANT_PROVIDER` (`auto`, `copilot`, or `demo`), and `COPILOT_MODEL`.
+
+> [!NOTE]
+> The app uses **your** Copilot sign-in for every chat, so it only accepts connections from your own
+> computer by default. It also rejects requests addressed to unknown host names, to block malicious
+> websites from using it through your browser.
 
 ## Built for AI-assisted development
 
@@ -161,6 +166,7 @@ review"). To request a review on a single pull request instead, run
 | `copilot` isn't found after installing            | Open a new terminal so your `PATH` refreshes, or use the install script / Homebrew / WinGet commands the doctor prints.                                                                                    |
 | Signed in but still in demo mode                  | A `COPILOT_GITHUB_TOKEN`, `GH_TOKEN`, or `GITHUB_TOKEN` variable overrides `copilot login`. Classic `ghp_` tokens aren't supported; unset it or use a fine-grained token with Copilot Requests permission. |
 | Port 3000 is in use                               | Set `PORT=3001` in `.env`.                                                                                                                                                                                 |
+| "This host is not allowed"                        | Add the host name you're using to `ALLOWED_HOSTS` in `.env`. To open the app from another device, also set `HOST=0.0.0.0`, but anyone on your network can then use your Copilot sign-in.                   |
 | A new prompt or tool isn't used                   | Restart the server and click **New conversation**. Existing conversations keep their original setup.                                                                                                       |
 
 ## License

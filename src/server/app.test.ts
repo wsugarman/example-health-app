@@ -71,6 +71,15 @@ describe("API", () => {
     expect(response.body.provider).toBe("demo");
   });
 
+  it("rejects requests addressed to an unknown host name", async () => {
+    const response = await request(testApp())
+      .post("/api/patients/test-patient/chat")
+      .set("Host", "attacker.example:3000")
+      .send({ message: "Any allergies?", conversationId: "conversation-1" })
+      .expect(403);
+    expect(response.body.error).toContain("not allowed");
+  });
+
   it("returns JSON errors without stack traces when the UI middleware fails", async () => {
     const app = createApp({
       repository: new PatientRepository([testRecord()]),

@@ -62,6 +62,9 @@ Use `npm run dev:demo` (or `ASSISTANT_PROVIDER=demo`) to run without Copilot. De
 - The assistant supports clinicians; prompts must not let it present diagnoses or treatment orders
   as definitive.
 - Never log chat messages or patient data on the server.
+- The server uses the signed-in user's Copilot credentials, so keep it local: listen on `127.0.0.1`
+  by default, keep the Host check (`hostCheck.ts`) before every route, and don't add CORS headers.
+- Never render images or raw HTML from AI output; prompt injection could use them to leak data.
 - Never commit secrets or tokens. Configuration goes in `.env` (git-ignored); document new settings
   in `.env.example`.
 

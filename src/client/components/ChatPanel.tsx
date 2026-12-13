@@ -232,7 +232,9 @@ function AssistantMessage({ turn }: { turn: AssistantTurn }) {
       )}
       {text ? (
         <div className="markdown">
-          <Markdown>{text}</Markdown>
+          {/* Images are dropped because loading one sends a request to any URL the model writes,
+              which prompt injection could use to leak chart data. */}
+          <Markdown disallowedElements={["img"]}>{text}</Markdown>
         </div>
       ) : (
         !turn.done && !turn.error && <p className="thinking">Thinking…</p>

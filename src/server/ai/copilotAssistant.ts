@@ -31,6 +31,9 @@ interface Conversation {
 
 const chartToolNames = new Set(chartTools.map((tool) => tool.name));
 
+/** Tags this app's Copilot sessions so leftovers can be found and deleted. */
+const CLIENT_NAME = "example-health";
+
 /**
  * Defense in depth: even though sessions only expose chart tools, reject any permission
  * request that is not one of our read-only chart tools (shell, file writes, URLs, ...).
@@ -74,6 +77,7 @@ export class CopilotAssistant implements ChatAssistant {
         throw new Error(auth.statusMessage ?? "Not signed in to GitHub Copilot.");
       }
       const detail = `Signed in as ${auth.login ?? "unknown user"}${options.model ? ` · ${options.model}` : ""}`;
+      await deleteAbandonedSessions(client);
       return new CopilotAssistant(client, detail, options);
     } catch (error) {
       await client.stop().catch(() => undefined);
@@ -170,6 +174,7 @@ export class CopilotAssistant implements ChatAssistant {
   private async createConversation(record: PatientRecord): Promise<Conversation> {
     const today = this.options.now?.() ?? new Date();
     const session = await this.client.createSession({
+      clientName: CLIENT_NAME,
       model: this.options.model,
       streaming: true,
       systemMessage: { mode: "replace", content: buildSystemPrompt(record, today) },
@@ -196,5 +201,22 @@ export class CopilotAssistant implements ChatAssistant {
         await this.endConversation(id);
       }
     }
+  }
+}
+
+/**
+ * Chat transcripts contain chart data. Conversations are normally deleted when they end, but a
+ * crash or a hot-reload restart can leave some behind in the local Copilot session history.
+ */
+async function deleteAbandonedSessions(client: CopilotClient): Promise<void> {
+  try {
+    const sessions = await client.listSessions();
+    for (const session of sessions) {
+      if (session.clientName === CLIENT_NAME) {
+        await client.deleteSession(session.sessionId).catch(() => undefined);
+      }
+    }
+  } catch {
+    // Cleanup is best-effort; never block startup on it.
   }
 }

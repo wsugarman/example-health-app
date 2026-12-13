@@ -30,6 +30,9 @@ may run read-only commands such as `git diff`, `git log`, `git status`, and `npm
 - No real-looking PHI in data, fixtures, tests, or docs (real names with real addresses or phone
   numbers, SSNs, real MRNs).
 - No logging of chat messages or chart data on the server. No secrets committed.
+- The user's Copilot credentials stay protected: the server listens on `127.0.0.1` by default, the
+  Host check in `hostCheck.ts` runs first, there are no CORS headers, and AI output never renders
+  images or raw HTML.
 
 **Clinical correctness of what users see**
 

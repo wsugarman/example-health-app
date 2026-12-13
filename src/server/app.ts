@@ -1,6 +1,7 @@
 import express, { type ErrorRequestHandler, type RequestHandler } from "express";
 import type { ChatAssistant } from "./ai/assistant";
 import type { PatientRepository } from "./fhir/patientRepository";
+import { requireAllowedHost } from "./hostCheck";
 import { chatRouter } from "./routes/chat";
 import { patientsRouter } from "./routes/patients";
 
@@ -11,17 +12,21 @@ export interface AppDependencies {
   now?: () => Date;
   /** Middleware that serves the React UI (Vite in development, static files in production). */
   ui?: RequestHandler[];
+  /** Extra Host header values to accept besides localhost and IP addresses (see hostCheck.ts). */
+  allowedHosts?: readonly string[];
 }
 
-/** Builds the Express app: the JSON API, then the UI, then a JSON error handler. */
+/** Builds the Express app: a Host check, the JSON API, then the UI, then a JSON error handler. */
 export function createApp({
   repository,
   assistant,
   now = () => new Date(),
   ui = [],
+  allowedHosts = [],
 }: AppDependencies) {
   const app = express();
   app.disable("x-powered-by");
+  app.use(requireAllowedHost(allowedHosts));
   app.use(express.json({ limit: "32kb" }));
 
   app.get("/api/health", (_req, res) => {

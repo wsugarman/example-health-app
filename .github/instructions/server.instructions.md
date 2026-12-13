@@ -19,3 +19,7 @@ applyTo: "src/server/**"
 - Chart tools return JSON-serializable data built from the `chart.ts` mappers. Return a short
   `{ message }` object when there is nothing to report, so the model doesn't guess.
 - If you add a chart tool, also teach `DemoAssistant` a keyword intent for it so demo mode stays useful.
+- Security: `requireAllowedHost` must stay the first middleware in `createApp()`, and `index.ts` must
+  keep listening on `127.0.0.1` unless `HOST` is set. Never return or log tokens, and never add CORS.
+- Copilot sessions are tagged with `clientName: "example-health"` so leftovers are deleted at startup.
+  Keep that tag on every session the app creates.

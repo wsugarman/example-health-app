@@ -21,6 +21,9 @@ Prettier and ESLint already cover style.
 - Flag anything that looks like real patient data (real-looking names with real phone numbers or
   addresses, SSNs) and anything that logs chat messages or patient data.
 - Flag secrets, tokens, or `.env` files being committed.
+- The app runs on the user's Copilot credentials. Flag changes that listen on all interfaces by
+  default, remove or bypass the Host check in `hostCheck.ts`, add CORS headers, return or log tokens,
+  or render images or raw HTML from AI output.
 
 ## Correctness
 

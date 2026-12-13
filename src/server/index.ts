@@ -14,6 +14,16 @@ if (existsSync(path.join(rootDir, ".env"))) {
   process.loadEnvFile(path.join(rootDir, ".env"));
 }
 const port = Number(process.env.PORT ?? 3000);
+// Only this computer can reach the app by default, so nobody else on the network can use your
+// Copilot sign-in. Set HOST=0.0.0.0 to expose it deliberately.
+const host = process.env.HOST?.trim() || "127.0.0.1";
+const allowedHosts = (process.env.ALLOWED_HOSTS ?? "")
+  .split(",")
+  .map((entry) => entry.trim())
+  .filter(Boolean);
+if (process.env.GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN) {
+  allowedHosts.push(`.${process.env.GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}`);
+}
 
 const repository = await PatientRepository.loadFromDirectory(
   path.join(rootDir, "data", "patients"),
@@ -42,22 +52,27 @@ if (production) {
   const { createServer } = await import("vite");
   const vite = await createServer({
     configFile: path.join(rootDir, "vite.config.ts"),
-    server: { middlewareMode: true, hmr: { server } },
+    server: { middlewareMode: true, hmr: { server }, allowedHosts },
     appType: "spa",
   });
   ui = [vite.middlewares];
 }
 
-const app = createApp({ repository, assistant, ui });
+const app = createApp({ repository, assistant, ui, allowedHosts });
 server.on("request", app);
 
-server.listen(port, () => {
+server.listen(port, host, () => {
   const status = assistant.status();
   console.log(`\n  🩺 Example Health is running at http://localhost:${port}`);
   console.log(
     `  🤖 Assistant: ${status.provider === "copilot" ? `GitHub Copilot — ${status.detail}` : status.detail}`,
   );
   console.log(`  📋 Loaded ${repository.list().length} patients\n`);
+  if (!["127.0.0.1", "localhost", "::1"].includes(host)) {
+    console.warn(
+      `⚠️  HOST=${host}: other devices on your network can use this app and your Copilot sign-in.\n`,
+    );
+  }
 });
 
 let shuttingDown = false;
