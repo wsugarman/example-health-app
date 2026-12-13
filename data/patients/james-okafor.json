@@ -1,0 +1,2756 @@
+{
+  "resourceType": "Bundle",
+  "id": "james-okafor-bundle",
+  "meta": {
+    "tag": [
+      {
+        "system": "https://example-health.test/tags",
+        "code": "synthetic",
+        "display": "Synthetic test data"
+      }
+    ]
+  },
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example-health.test/fhir/Patient/james-okafor",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "james-okafor",
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "text": "MRN"
+            },
+            "system": "https://example-health.test/mrn",
+            "value": "EH-238517"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Okafor",
+            "given": [
+              "James",
+              "Chukwuemeka"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1981-09-03",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "555-0167",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "james.okafor@example.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "418 Magnolia Terrace NE"
+            ],
+            "city": "Atlanta",
+            "state": "GA",
+            "postalCode": "30308",
+            "country": "US"
+          }
+        ],
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "en-US"
+                }
+              ],
+              "text": "English"
+            },
+            "preferred": true
+          }
+        ],
+        "generalPractitioner": [
+          {
+            "display": "Dr. Nathan Brooks"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/james-okafor-enc-1",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-okafor-enc-1",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Annual physical exam"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Nathan Brooks"
+            }
+          }
+        ],
+        "period": {
+          "start": "2023-04-11T08:00:00-04:00",
+          "end": "2023-04-11T08:40:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Annual preventive visit"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Midtown Family Medicine"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/james-okafor-enc-2",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-okafor-enc-2",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Asthma follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Nathan Brooks"
+            }
+          }
+        ],
+        "period": {
+          "start": "2024-05-07T09:15:00-04:00",
+          "end": "2024-05-07T09:45:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Nighttime cough and wheeze; seasonal allergy flare"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Midtown Family Medicine"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/james-okafor-enc-3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-okafor-enc-3",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Annual physical exam"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Nathan Brooks"
+            }
+          }
+        ],
+        "period": {
+          "start": "2025-10-09T08:30:00-04:00",
+          "end": "2025-10-09T09:00:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Annual preventive visit; influenza and COVID-19 vaccination"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Midtown Family Medicine"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/james-okafor-enc-4",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-okafor-enc-4",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "EMER",
+          "display": "emergency"
+        },
+        "type": [
+          {
+            "text": "Emergency department visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Olivia Grant"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-08-14T19:40:00-04:00",
+          "end": "2026-08-14T23:55:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Shortness of breath and wheezing for 2 days"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Atlanta Medical Center Emergency Department"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/james-okafor-enc-5",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-okafor-enc-5",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Post-ED follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Nathan Brooks"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-08-28T10:00:00-04:00",
+          "end": "2026-08-28T10:30:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Follow-up after ED visit for asthma exacerbation"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Midtown Family Medicine"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/james-okafor-enc-6",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-okafor-enc-6",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "VR",
+          "display": "virtual"
+        },
+        "type": [
+          {
+            "text": "Telehealth asthma follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Nathan Brooks"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-11-19T16:00:00-05:00",
+          "end": "2026-11-19T16:20:00-05:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Asthma control check after step-up therapy"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Midtown Family Medicine"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/james-okafor-cond-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "james-okafor-cond-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "427295004",
+              "display": "Moderate persistent asthma"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J45.40",
+              "display": "Moderate persistent asthma, uncomplicated"
+            }
+          ],
+          "text": "Moderate persistent asthma"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "onsetDateTime": "2011-04-15",
+        "recordedDate": "2016-02-09",
+        "note": [
+          {
+            "text": "Former smoker (quit 2015). Stepped up to medium-dose ICS/LABA (fluticasone/salmeterol 250/50) after the 08/2026 exacerbation."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/james-okafor-cond-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "james-okafor-cond-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "61582004",
+              "display": "Allergic rhinitis"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J30.9",
+              "display": "Allergic rhinitis, unspecified"
+            }
+          ],
+          "text": "Allergic rhinitis"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "onsetDateTime": "2003-05-01",
+        "recordedDate": "2016-02-09",
+        "note": [
+          {
+            "text": "Triggers: grass pollen (spring) and cats."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/james-okafor-cond-3",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "james-okafor-cond-3",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "414916001",
+              "display": "Obesity"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E66.9",
+              "display": "Obesity, unspecified"
+            }
+          ],
+          "text": "Obesity (BMI 30-35)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "onsetDateTime": "2018-01-01",
+        "recordedDate": "2023-04-11T08:35:00-04:00"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/james-okafor-cond-4",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "james-okafor-cond-4",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "resolved",
+              "display": "Resolved"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "encounter-diagnosis",
+                "display": "Encounter Diagnosis"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "708038006",
+              "display": "Acute exacerbation of asthma"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J45.41",
+              "display": "Moderate persistent asthma with (acute) exacerbation"
+            }
+          ],
+          "text": "Acute asthma exacerbation"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "onsetDateTime": "2026-08-12",
+        "abatementDateTime": "2026-08-28",
+        "recordedDate": "2026-08-14T21:10:00-04:00",
+        "note": [
+          {
+            "text": "Triggered by viral upper respiratory infection during high pollen counts. Treated in ED with nebulized albuterol/ipratropium and oral prednisone; discharged home."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/AllergyIntolerance/james-okafor-alg-1",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "james-okafor-alg-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "type": "allergy",
+        "category": [
+          "environment"
+        ],
+        "criticality": "low",
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "256277009",
+              "display": "Grass pollen"
+            }
+          ],
+          "text": "Grass pollen"
+        },
+        "patient": {
+          "reference": "Patient/james-okafor"
+        },
+        "recordedDate": "2016-02-09",
+        "reaction": [
+          {
+            "manifestation": [
+              {
+                "text": "Sneezing"
+              },
+              {
+                "text": "Rhinorrhea"
+              },
+              {
+                "text": "Itchy, watery eyes"
+              }
+            ],
+            "severity": "mild"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/AllergyIntolerance/james-okafor-alg-2",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "james-okafor-alg-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "type": "allergy",
+        "category": [
+          "environment"
+        ],
+        "criticality": "low",
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "260152009",
+              "display": "Cat dander"
+            }
+          ],
+          "text": "Cat dander"
+        },
+        "patient": {
+          "reference": "Patient/james-okafor"
+        },
+        "recordedDate": "2016-02-09",
+        "reaction": [
+          {
+            "manifestation": [
+              {
+                "text": "Nasal congestion"
+              },
+              {
+                "text": "Wheezing"
+              }
+            ],
+            "severity": "moderate"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/james-okafor-med-1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-okafor-med-1",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "896209",
+              "display": "60 ACTUAT fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler"
+            }
+          ],
+          "text": "Fluticasone propionate/salmeterol 250/50 mcg dry powder inhaler"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-5"
+        },
+        "authoredOn": "2026-08-28T10:25:00-04:00",
+        "requester": {
+          "display": "Dr. Nathan Brooks"
+        },
+        "reasonCode": [
+          {
+            "text": "Moderate persistent asthma (step-up after exacerbation)"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Inhale 1 puff by mouth twice daily. Rinse mouth after each use."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/james-okafor-med-2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-okafor-med-2",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "2123076",
+              "display": "NDA020983 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+            }
+          ],
+          "text": "Albuterol HFA 90 mcg/actuation inhaler"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "authoredOn": "2026-08-14T23:30:00-04:00",
+        "requester": {
+          "display": "Dr. Olivia Grant"
+        },
+        "reasonCode": [
+          {
+            "text": "Asthma symptoms"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Inhale 2 puffs by mouth every 4 to 6 hours as needed for wheezing or shortness of breath",
+            "asNeededBoolean": true
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/james-okafor-med-3",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-okafor-med-3",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1014678",
+              "display": "cetirizine hydrochloride 10 MG Oral Tablet"
+            }
+          ],
+          "text": "Cetirizine 10 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "authoredOn": "2024-05-07T09:40:00-04:00",
+        "requester": {
+          "display": "Dr. Nathan Brooks"
+        },
+        "reasonCode": [
+          {
+            "text": "Allergic rhinitis"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (10 mg) by mouth once daily"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/james-okafor-med-4",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-okafor-med-4",
+        "status": "completed",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "312615",
+              "display": "prednisone 20 MG Oral Tablet"
+            }
+          ],
+          "text": "Prednisone 20 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "authoredOn": "2026-08-14T23:30:00-04:00",
+        "requester": {
+          "display": "Dr. Olivia Grant"
+        },
+        "reasonCode": [
+          {
+            "text": "Acute asthma exacerbation"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 2 tablets (40 mg) by mouth once daily for 5 days"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/james-okafor-med-5",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-okafor-med-5",
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "896184",
+              "display": "60 ACTUAT fluticasone propionate 0.1 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler"
+            }
+          ],
+          "text": "Fluticasone propionate/salmeterol 100/50 mcg dry powder inhaler"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "authoredOn": "2024-05-07T09:40:00-04:00",
+        "requester": {
+          "display": "Dr. Nathan Brooks"
+        },
+        "reasonCode": [
+          {
+            "text": "Moderate persistent asthma"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Inhale 1 puff by mouth twice daily. Rinse mouth after each use."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/james-okafor-imm-1",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "james-okafor-imm-1",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "140",
+              "display": "Influenza, seasonal, injectable, preservative free"
+            }
+          ],
+          "text": "Influenza vaccine (2025-2026 season)"
+        },
+        "patient": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-3"
+        },
+        "occurrenceDateTime": "2025-10-09T08:55:00-04:00",
+        "primarySource": true,
+        "lotNumber": "FLU2510T"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/james-okafor-imm-2",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "james-okafor-imm-2",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "309",
+              "display": "COVID-19, mRNA, LNP-S, PF, tris-sucrose, 30 mcg/0.3 mL dose"
+            }
+          ],
+          "text": "COVID-19 vaccine, mRNA (2025-2026 formula)"
+        },
+        "patient": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-3"
+        },
+        "occurrenceDateTime": "2025-10-09T08:57:00-04:00",
+        "primarySource": true,
+        "lotNumber": "CV25F88"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/james-okafor-imm-3",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "james-okafor-imm-3",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "115",
+              "display": "Tdap"
+            }
+          ],
+          "text": "Tdap"
+        },
+        "patient": {
+          "reference": "Patient/james-okafor"
+        },
+        "occurrenceDateTime": "2019-06-18T11:00:00-04:00",
+        "primarySource": true,
+        "lotNumber": "TDP19E05"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:05:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 128,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 82,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-2",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:05:00-04:00",
+        "valueQuantity": {
+          "value": 74,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-3",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:05:00-04:00",
+        "valueQuantity": {
+          "value": 178,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-4",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-4",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:05:00-04:00",
+        "valueQuantity": {
+          "value": 103.2,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-5",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:05:00-04:00",
+        "valueQuantity": {
+          "value": 32.6,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-6",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-6",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "19935-6",
+              "display": "Maximum expiratory gas flow Respiratory system airway by Peak flow meter"
+            }
+          ],
+          "text": "Peak expiratory flow (PEF)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:05:00-04:00",
+        "valueQuantity": {
+          "value": 390,
+          "unit": "L/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "L/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-7",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-7",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "social-history",
+                "display": "Social History"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "72166-2",
+              "display": "Tobacco smoking status"
+            }
+          ],
+          "text": "Tobacco smoking status"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:05:00-04:00",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "8517006",
+              "display": "Ex-smoker"
+            }
+          ],
+          "text": "Former smoker"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-8",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-8",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "711-2",
+              "display": "Eosinophils [#/volume] in Blood by Automated count"
+            }
+          ],
+          "text": "Eosinophils (absolute count)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-1"
+        },
+        "effectiveDateTime": "2023-04-11T08:20:00-04:00",
+        "valueQuantity": {
+          "value": 0.52,
+          "unit": "10^3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "10^3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 0.4,
+              "unit": "10^3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "text": "0.0-0.4 10^3/uL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-9",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-9",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "effectiveDateTime": "2024-05-07T09:20:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 130,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 84,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-10",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-10",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "effectiveDateTime": "2024-05-07T09:20:00-04:00",
+        "valueQuantity": {
+          "value": 76,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-11",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-11",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "effectiveDateTime": "2024-05-07T09:20:00-04:00",
+        "valueQuantity": {
+          "value": 104.8,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-12",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-12",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "effectiveDateTime": "2024-05-07T09:20:00-04:00",
+        "valueQuantity": {
+          "value": 33.1,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-13",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-13",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "19935-6",
+              "display": "Maximum expiratory gas flow Respiratory system airway by Peak flow meter"
+            }
+          ],
+          "text": "Peak expiratory flow (PEF)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "effectiveDateTime": "2024-05-07T09:20:00-04:00",
+        "valueQuantity": {
+          "value": 380,
+          "unit": "L/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "L/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-14",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-14",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "711-2",
+              "display": "Eosinophils [#/volume] in Blood by Automated count"
+            }
+          ],
+          "text": "Eosinophils (absolute count)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "effectiveDateTime": "2024-05-07T09:35:00-04:00",
+        "valueQuantity": {
+          "value": 0.58,
+          "unit": "10^3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "10^3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 0.4,
+              "unit": "10^3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "text": "0.0-0.4 10^3/uL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-15",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-15",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "19113-0",
+              "display": "IgE [Units/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "IgE, total"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-2"
+        },
+        "effectiveDateTime": "2024-05-07T09:35:00-04:00",
+        "valueQuantity": {
+          "value": 412,
+          "unit": "IU/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "[IU]/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 114,
+              "unit": "IU/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "[IU]/mL"
+            },
+            "text": "<=114 IU/mL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-16",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-16",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-3"
+        },
+        "effectiveDateTime": "2025-10-09T08:35:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 132,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 84,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-17",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-17",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-3"
+        },
+        "effectiveDateTime": "2025-10-09T08:35:00-04:00",
+        "valueQuantity": {
+          "value": 72,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-18",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-18",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-3"
+        },
+        "effectiveDateTime": "2025-10-09T08:35:00-04:00",
+        "valueQuantity": {
+          "value": 105.6,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-19",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-19",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-3"
+        },
+        "effectiveDateTime": "2025-10-09T08:35:00-04:00",
+        "valueQuantity": {
+          "value": 33.3,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-20",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-20",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T19:45:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 142,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 88,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-21",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-21",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T19:45:00-04:00",
+        "valueQuantity": {
+          "value": 112,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-22",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-22",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T19:45:00-04:00",
+        "valueQuantity": {
+          "value": 26,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-23",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-23",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T19:45:00-04:00",
+        "valueQuantity": {
+          "value": 37.4,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-24",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-24",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "59408-5",
+              "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+            }
+          ],
+          "text": "Oxygen saturation (SpO2)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T19:45:00-04:00",
+        "valueQuantity": {
+          "value": 91,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-25",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-25",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "19935-6",
+              "display": "Maximum expiratory gas flow Respiratory system airway by Peak flow meter"
+            }
+          ],
+          "text": "Peak expiratory flow (PEF)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T19:45:00-04:00",
+        "valueQuantity": {
+          "value": 310,
+          "unit": "L/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "L/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-26",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-26",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "711-2",
+              "display": "Eosinophils [#/volume] in Blood by Automated count"
+            }
+          ],
+          "text": "Eosinophils (absolute count)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T20:10:00-04:00",
+        "valueQuantity": {
+          "value": 0.71,
+          "unit": "10^3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "10^3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 0.4,
+              "unit": "10^3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "text": "0.0-0.4 10^3/uL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-27",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-27",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "59408-5",
+              "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+            }
+          ],
+          "text": "Oxygen saturation (SpO2)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-4"
+        },
+        "effectiveDateTime": "2026-08-14T22:30:00-04:00",
+        "valueQuantity": {
+          "value": 96,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-28",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-28",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-5"
+        },
+        "effectiveDateTime": "2026-08-28T10:05:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 130,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 82,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-29",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-29",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-5"
+        },
+        "effectiveDateTime": "2026-08-28T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 78,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-30",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-30",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "59408-5",
+              "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+            }
+          ],
+          "text": "Oxygen saturation (SpO2)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-5"
+        },
+        "effectiveDateTime": "2026-08-28T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 97,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-31",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-31",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-5"
+        },
+        "effectiveDateTime": "2026-08-28T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 105,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-32",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-32",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-5"
+        },
+        "effectiveDateTime": "2026-08-28T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 33.1,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-33",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-33",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "19935-6",
+              "display": "Maximum expiratory gas flow Respiratory system airway by Peak flow meter"
+            }
+          ],
+          "text": "Peak expiratory flow (PEF)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-5"
+        },
+        "effectiveDateTime": "2026-08-28T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 400,
+          "unit": "L/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "L/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/james-okafor-obs-34",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-okafor-obs-34",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "19935-6",
+              "display": "Maximum expiratory gas flow Respiratory system airway by Peak flow meter"
+            }
+          ],
+          "text": "Peak expiratory flow (PEF)"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "encounter": {
+          "reference": "Encounter/james-okafor-enc-6"
+        },
+        "effectiveDateTime": "2026-11-19T07:30:00-05:00",
+        "valueQuantity": {
+          "value": 420,
+          "unit": "L/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "L/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/james-okafor-doc-1",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "james-okafor-doc-1",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "18842-5",
+              "display": "Discharge summary"
+            }
+          ],
+          "text": "Discharge summary"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "date": "2026-08-15T00:05:00-04:00",
+        "author": [
+          {
+            "display": "Dr. Olivia Grant"
+          }
+        ],
+        "description": "ED discharge summary - asthma exacerbation",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "ED discharge summary - asthma exacerbation",
+              "data": "RU1FUkdFTkNZIERFUEFSVE1FTlQgRElTQ0hBUkdFIFNVTU1BUlkKUGF0aWVudDogSmFtZXMgQ2h1a3d1ZW1la2EgT2thZm9yIHwgRE9COiAxOTgxLTA5LTAzIHwgTVJOOiBFSC0yMzg1MTcKQXJyaXZhbDogMjAyNi0wOC0xNCAxOTo0MCB8IERpc2NoYXJnZTogMjAyNi0wOC0xNCAyMzo1NSB8IEF0dGVuZGluZzogRHIuIE9saXZpYSBHcmFudAoKQ0hJRUYgQ09NUExBSU5UOiBTaG9ydG5lc3Mgb2YgYnJlYXRoIGFuZCB3aGVlemluZyBmb3IgMiBkYXlzLgoKSElTVE9SWTogNDQteWVhci1vbGQgbWFuIHdpdGggbW9kZXJhdGUgcGVyc2lzdGVudCBhc3RobWEgb24gZmx1dGljYXNvbmUvc2FsbWV0ZXJvbCAxMDAvNTAgdHdpY2UgZGFpbHksIGFsbGVyZ2ljIHJoaW5pdGlzLCBhbmQgb2Jlc2l0eTsgZm9ybWVyIHNtb2tlci4gVHdvIGRheXMgb2Ygd29yc2VuaW5nIHdoZWV6ZSwgY2hlc3QgdGlnaHRuZXNzLCBhbmQgbmlnaHQgY291Z2ggYWZ0ZXIgYSBjb2xkIGR1cmluZyBoaWdoIHBvbGxlbiBjb3VudHMuIFVzaW5nIGFsYnV0ZXJvbCBldmVyeSAyLTMgaG91cnMgdG9kYXkgd2l0aCBicmllZiByZWxpZWYuIE5vIHByaW9yIGludHViYXRpb24gb3IgSUNVIGFkbWlzc2lvbi4gTm8gZmV2ZXIuCgpFRCBDT1VSU0U6IFRyaWFnZSBIUiAxMTIsIFJSIDI2LCB0ZW1wZXJhdHVyZSAzNy40IEMsIFNwTzIgOTElIG9uIHJvb20gYWlyLCBwZWFrIGZsb3cgMzEwIEwvbWluIChwZXJzb25hbCBiZXN0IGFib3V0IDQ1MCkuIERpZmZ1c2UgZXhwaXJhdG9yeSB3aGVlemU7IHNwZWFraW5nIGluIGZ1bGwgc2VudGVuY2VzLiBSZWNlaXZlZCBhbGJ1dGVyb2wvaXByYXRyb3BpdW0gbmVidWxpemVyIHgzIGFuZCBwcmVkbmlzb25lIDQwIG1nIGJ5IG1vdXRoLiBDQkMgbm90YWJsZSBmb3IgYWJzb2x1dGUgZW9zaW5vcGhpbHMgMC43MSB4MTBeMy91TC4gQWZ0ZXIgdHJlYXRtZW50IFNwTzIgOTYlIG9uIHJvb20gYWlyLCB3aGVlemUgbXVjaCBpbXByb3ZlZCwgYW1idWxhdGVkIHdpdGhvdXQgZGVzYXR1cmF0aW9uLgoKRElBR05PU0lTOiBBY3V0ZSBleGFjZXJiYXRpb24gb2YgbW9kZXJhdGUgcGVyc2lzdGVudCBhc3RobWEuCgpESVNQT1NJVElPTjogRGlzY2hhcmdlZCBob21lIGluIHN0YWJsZSBjb25kaXRpb24uCgpESVNDSEFSR0UgTUVESUNBVElPTlM6IFByZWRuaXNvbmUgNDAgbWcgYnkgbW91dGggZGFpbHkgZm9yIDUgZGF5cyAoZGF5IDEgZG9zZSBnaXZlbiBpbiBFRCkuIEFsYnV0ZXJvbCBIRkEgMiBwdWZmcyBldmVyeSA0LTYgaG91cnMgYXMgbmVlZGVkIChuZXcgaW5oYWxlciBwcmVzY3JpYmVkKS4gQ29udGludWUgZmx1dGljYXNvbmUvc2FsbWV0ZXJvbCBhbmQgY2V0aXJpemluZS4KCklOU1RSVUNUSU9OUzogUmV0dXJuIGZvciB3b3JzZW5pbmcgYnJlYXRobGVzc25lc3MsIGRpZmZpY3VsdHkgc3BlYWtpbmcsIG9yIG5lZWRpbmcgYWxidXRlcm9sIG1vcmUgb2Z0ZW4gdGhhbiBldmVyeSA0IGhvdXJzLiBGb2xsb3cgdXAgd2l0aCBEci4gTmF0aGFuIEJyb29rcyB3aXRoaW4gMiB3ZWVrcy4="
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/james-okafor-enc-4"
+            }
+          ],
+          "period": {
+            "start": "2026-08-14T19:40:00-04:00"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/james-okafor-doc-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "james-okafor-doc-2",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/james-okafor"
+        },
+        "date": "2026-11-19T16:30:00-05:00",
+        "author": [
+          {
+            "display": "Dr. Nathan Brooks"
+          }
+        ],
+        "description": "Telehealth progress note - asthma follow-up",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Telehealth progress note - asthma follow-up",
+              "data": "VEVMRUhFQUxUSCBQUk9HUkVTUyBOT1RFICh2aWRlbyB2aXNpdCkKUGF0aWVudDogSmFtZXMgQ2h1a3d1ZW1la2EgT2thZm9yIHwgRE9COiAxOTgxLTA5LTAzIHwgTVJOOiBFSC0yMzg1MTcKRGF0ZSBvZiBzZXJ2aWNlOiAyMDI2LTExLTE5IHwgUHJvdmlkZXI6IERyLiBOYXRoYW4gQnJvb2tzCgpTVUJKRUNUSVZFCjQ1LXllYXItb2xkIG1hbiB3aXRoIG1vZGVyYXRlIHBlcnNpc3RlbnQgYXN0aG1hIHNlZW4gaW4gdGhlIEVEIG9uIDA4LzE0LzIwMjYgZm9yIGFuIGV4YWNlcmJhdGlvbjsgc3RlcHBlZCB1cCB0byBmbHV0aWNhc29uZS9zYWxtZXRlcm9sIDI1MC81MCB0d2ljZSBkYWlseSBvbiAwOC8yOC4gUmVwb3J0cyBnb29kIGNvbnRyb2wgc2luY2UgdGhlbjogZGF5dGltZSBzeW1wdG9tcyBsZXNzIHRoYW4gdHdpY2UgYSB3ZWVrLCBubyBuaWdodCBhd2FrZW5pbmdzLCBhbGJ1dGVyb2wgYWJvdXQgb25jZSBhIHdlZWsuIEhvbWUgcGVhayBmbG93cyA0MDAtNDMwIEwvbWluOyA0MjAgTC9taW4gdGhpcyBtb3JuaW5nLiBUYWtpbmcgY2V0aXJpemluZSBkYWlseTsgZmFsbCBhbGxlcmd5IHN5bXB0b21zIG1pbGQuIE5vIG9yYWwgc3Rlcm9pZCBjb3Vyc2VzIHNpbmNlIEF1Z3VzdC4KCk9CSkVDVElWRQpXZWxsLWFwcGVhcmluZyBvbiB2aWRlbywgc3BlYWtpbmcgZnVsbCBzZW50ZW5jZXMsIG5vIGF1ZGlibGUgd2hlZXplIG9yIGFjY2Vzc29yeSBtdXNjbGUgdXNlLiBIb21lIFBFRiA0MjAgTC9taW4uCgpBU1NFU1NNRU5UIEFORCBQTEFOCjEuIE1vZGVyYXRlIHBlcnNpc3RlbnQgYXN0aG1hLCBub3cgd2VsbCBjb250cm9sbGVkIG9uIG1lZGl1bS1kb3NlIElDUy9MQUJBOiBjb250aW51ZSBmbHV0aWNhc29uZS9zYWxtZXRlcm9sIDI1MC81MCBvbmUgaW5oYWxhdGlvbiB0d2ljZSBkYWlseTsgcmluc2UgbW91dGggYWZ0ZXIgdXNlLiBBbGJ1dGVyb2wgYXMgbmVlZGVkLiBSZXZpZXdlZCB3cml0dGVuIGFzdGhtYSBhY3Rpb24gcGxhbi4gQ29uc2lkZXIgc3RlcC1kb3duIGFmdGVyIDMgbW9udGhzIG9mIHN0YWJsZSBjb250cm9sLgoyLiBBbGxlcmdpYyByaGluaXRpczogY29udGludWUgY2V0aXJpemluZSAxMCBtZyBkYWlseTsgbGltaXQgY2F0IGV4cG9zdXJlLgozLiBPYmVzaXR5IChCTUkgMzMuMSBhdCBsYXN0IGluLXBlcnNvbiB2aXNpdCk6IGRpc2N1c3NlZCBudXRyaXRpb24gcmVmZXJyYWw7IHBhdGllbnQgaW50ZXJlc3RlZC4KNC4gSGVhbHRoIG1haW50ZW5hbmNlOiBkdWUgZm9yIHRoaXMgc2Vhc29uJ3MgaW5mbHVlbnphIGFuZCBDT1ZJRC0xOSB2YWNjaW5lczsgcGxhbnMgdG8gZ2V0IHRoZW0gYXQgaGlzIHBoYXJtYWN5LgpSZXR1cm4gaW4gcGVyc29uIGluIDMgbW9udGhzIHdpdGggc3Bpcm9tZXRyeS4="
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/james-okafor-enc-6"
+            }
+          ],
+          "period": {
+            "start": "2026-11-19T16:00:00-05:00"
+          }
+        }
+      }
+    }
+  ]
+}

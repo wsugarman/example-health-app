@@ -1,0 +1,18 @@
+# Repository settings for the GitHub Copilot app.
+# https://docs.github.com/copilot/reference/github-copilot-app-reference/repository-configuration
+scripts:
+  - name: Install dependencies
+    command: npm ci
+    triggers:
+      - session.create
+  - name: Run app
+    command: npm run dev
+  - name: Run app (demo mode, no AI)
+    command: npm run dev:demo
+  - name: Check (lint, typecheck, test, build)
+    command: npm run check
+  - name: Doctor (Copilot CLI and sign-in)
+    command: npm run doctor -- --check
+
+server_ready_pattern: 'running at (https?://\S+)'
+auto_open_in_browser: true

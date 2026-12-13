@@ -1,0 +1,2333 @@
+{
+  "resourceType": "Bundle",
+  "id": "daniel-kim-bundle",
+  "meta": {
+    "tag": [
+      {
+        "system": "https://example-health.test/tags",
+        "code": "synthetic",
+        "display": "Synthetic test data"
+      }
+    ]
+  },
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example-health.test/fhir/Patient/daniel-kim",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "daniel-kim",
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "text": "MRN"
+            },
+            "system": "https://example-health.test/mrn",
+            "value": "EH-587230"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Kim",
+            "given": [
+              "Daniel",
+              "Joon"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2014-02-17",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "555-0119",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "kim.family@example.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "5512 Ravenna Ave NE"
+            ],
+            "city": "Seattle",
+            "state": "WA",
+            "postalCode": "98105",
+            "country": "US"
+          }
+        ],
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "en-US"
+                }
+              ],
+              "text": "English"
+            },
+            "preferred": true
+          }
+        ],
+        "generalPractitioner": [
+          {
+            "display": "Dr. Rachel Nguyen"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/daniel-kim-enc-1",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "daniel-kim-enc-1",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Well-child visit (9 years)"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rachel Nguyen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2023-03-14T15:00:00-07:00",
+          "end": "2023-03-14T15:30:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Routine well-child visit"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Northgate Pediatrics"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/daniel-kim-enc-2",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "daniel-kim-enc-2",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "ADHD medication follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rachel Nguyen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2023-10-10T16:00:00-07:00",
+          "end": "2023-10-10T16:20:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "ADHD follow-up; school-year symptom review"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Northgate Pediatrics"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/daniel-kim-enc-3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "daniel-kim-enc-3",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Well-child visit (10 years)"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rachel Nguyen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2024-03-19T15:30:00-07:00",
+          "end": "2024-03-19T16:00:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Routine well-child visit; ADHD dose review"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Northgate Pediatrics"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/daniel-kim-enc-4",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "daniel-kim-enc-4",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Well-child visit (11 years)"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rachel Nguyen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2025-03-11T15:00:00-07:00",
+          "end": "2025-03-11T15:40:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Routine well-child visit; adolescent vaccines"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Northgate Pediatrics"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/daniel-kim-enc-5",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "daniel-kim-enc-5",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "ADHD medication follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rachel Nguyen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2025-11-04T16:00:00-08:00",
+          "end": "2025-11-04T16:20:00-08:00"
+        },
+        "reasonCode": [
+          {
+            "text": "ADHD follow-up; influenza vaccination; school medication forms"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Northgate Pediatrics"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/daniel-kim-enc-6",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "daniel-kim-enc-6",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "ADHD medication follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rachel Nguyen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-11-10T15:30:00-08:00",
+          "end": "2026-11-10T15:50:00-08:00"
+        },
+        "reasonCode": [
+          {
+            "text": "ADHD medication check and refill"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Northgate Pediatrics"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/daniel-kim-cond-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "daniel-kim-cond-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "31177006",
+              "display": "Attention deficit hyperactivity disorder, combined type"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "F90.2",
+              "display": "Attention-deficit hyperactivity disorder, combined type"
+            }
+          ],
+          "text": "ADHD, combined type"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "onsetDateTime": "2021-10-05",
+        "recordedDate": "2021-11-16",
+        "note": [
+          {
+            "text": "Diagnosed at age 7 using parent and teacher Vanderbilt rating scales."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/daniel-kim-cond-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "daniel-kim-cond-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "427679007",
+              "display": "Mild intermittent asthma"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J45.20",
+              "display": "Mild intermittent asthma, uncomplicated"
+            }
+          ],
+          "text": "Mild intermittent asthma"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "onsetDateTime": "2018-02-20",
+        "recordedDate": "2018-02-20",
+        "note": [
+          {
+            "text": "Exercise- and viral-triggered. No ED visits or oral steroid courses in the past 3 years."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/AllergyIntolerance/daniel-kim-alg-1",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "daniel-kim-alg-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "type": "allergy",
+        "category": [
+          "food"
+        ],
+        "criticality": "high",
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "762952008",
+              "display": "Peanut"
+            }
+          ],
+          "text": "Peanut"
+        },
+        "patient": {
+          "reference": "Patient/daniel-kim"
+        },
+        "recordedDate": "2016-05-10",
+        "reaction": [
+          {
+            "manifestation": [
+              {
+                "text": "Anaphylaxis"
+              },
+              {
+                "text": "Generalized hives"
+              },
+              {
+                "text": "Vomiting"
+              }
+            ],
+            "severity": "severe"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/daniel-kim-med-1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "daniel-kim-med-1",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1091170",
+              "display": "24 HR methylphenidate hydrochloride 27 MG Extended Release Oral Tablet"
+            }
+          ],
+          "text": "Methylphenidate ER 27 mg oral tablet (24 hr)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-6"
+        },
+        "authoredOn": "2026-11-10T15:45:00-08:00",
+        "requester": {
+          "display": "Dr. Rachel Nguyen"
+        },
+        "reasonCode": [
+          {
+            "text": "ADHD, combined type"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (27 mg) by mouth every morning. Swallow whole; do not crush or chew."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/daniel-kim-med-2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "daniel-kim-med-2",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1870230",
+              "display": "NDA020800 0.3 ML epinephrine 1 MG/ML Auto-Injector"
+            }
+          ],
+          "text": "Epinephrine 0.3 mg/0.3 mL auto-injector (2-pack)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "authoredOn": "2025-11-04T16:15:00-08:00",
+        "requester": {
+          "display": "Dr. Rachel Nguyen"
+        },
+        "reasonCode": [
+          {
+            "text": "Peanut allergy - emergency treatment of anaphylaxis"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Inject 0.3 mg into the outer thigh as needed for anaphylaxis. May repeat once after 5-15 minutes. Call 911 after use.",
+            "asNeededBoolean": true
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/daniel-kim-med-3",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "daniel-kim-med-3",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "2123076",
+              "display": "NDA020983 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+            }
+          ],
+          "text": "Albuterol HFA 90 mcg/actuation inhaler"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "authoredOn": "2025-11-04T16:15:00-08:00",
+        "requester": {
+          "display": "Dr. Rachel Nguyen"
+        },
+        "reasonCode": [
+          {
+            "text": "Mild intermittent asthma"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Inhale 2 puffs with spacer every 4 hours as needed for wheezing, and 15 minutes before exercise as needed",
+            "asNeededBoolean": true
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/daniel-kim-med-4",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "daniel-kim-med-4",
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1091155",
+              "display": "24 HR methylphenidate hydrochloride 18 MG Extended Release Oral Tablet"
+            }
+          ],
+          "text": "Methylphenidate ER 18 mg oral tablet (24 hr)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-2"
+        },
+        "authoredOn": "2023-10-10T16:15:00-07:00",
+        "requester": {
+          "display": "Dr. Rachel Nguyen"
+        },
+        "reasonCode": [
+          {
+            "text": "ADHD, combined type"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (18 mg) by mouth every morning. Swallow whole; do not crush or chew."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/daniel-kim-imm-1",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "daniel-kim-imm-1",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "115",
+              "display": "Tdap"
+            }
+          ],
+          "text": "Tdap"
+        },
+        "patient": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "occurrenceDateTime": "2025-03-11T15:30:00-07:00",
+        "primarySource": true,
+        "lotNumber": "TDP25B02"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/daniel-kim-imm-2",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "daniel-kim-imm-2",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "203",
+              "display": "Meningococcal ACWY conjugate vaccine, tetanus toxoid (MenACWY-TT)"
+            }
+          ],
+          "text": "Meningococcal ACWY conjugate vaccine (MenACWY), dose 1"
+        },
+        "patient": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "occurrenceDateTime": "2025-03-11T15:31:00-07:00",
+        "primarySource": true,
+        "lotNumber": "MCV25A14",
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 1,
+            "seriesDosesPositiveInt": 2
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/daniel-kim-imm-3",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "daniel-kim-imm-3",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "165",
+              "display": "HPV9"
+            }
+          ],
+          "text": "HPV vaccine (9-valent), dose 1 of 2"
+        },
+        "patient": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "occurrenceDateTime": "2025-03-11T15:32:00-07:00",
+        "primarySource": true,
+        "lotNumber": "HPV25C21",
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 1,
+            "seriesDosesPositiveInt": 2
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/daniel-kim-imm-4",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "daniel-kim-imm-4",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "140",
+              "display": "Influenza, seasonal, injectable, preservative free"
+            }
+          ],
+          "text": "Influenza vaccine (2025-2026 season)"
+        },
+        "patient": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "occurrenceDateTime": "2025-11-04T16:15:00-08:00",
+        "primarySource": true,
+        "lotNumber": "FLU2510S"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T15:05:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 102,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 64,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-2",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 84,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-3",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 140,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-4",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-4",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 33,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-5",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 16.8,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-6",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-6",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-2"
+        },
+        "effectiveDateTime": "2023-10-10T16:05:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 104,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 64,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-7",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-7",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-2"
+        },
+        "effectiveDateTime": "2023-10-10T16:05:00-07:00",
+        "valueQuantity": {
+          "value": 90,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-8",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-8",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-2"
+        },
+        "effectiveDateTime": "2023-10-10T16:05:00-07:00",
+        "valueQuantity": {
+          "value": 142,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-9",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-9",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-2"
+        },
+        "effectiveDateTime": "2023-10-10T16:05:00-07:00",
+        "valueQuantity": {
+          "value": 34.1,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-10",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-10",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-2"
+        },
+        "effectiveDateTime": "2023-10-10T16:05:00-07:00",
+        "valueQuantity": {
+          "value": 16.9,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-11",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-11",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-3"
+        },
+        "effectiveDateTime": "2024-03-19T15:35:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 104,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 66,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-12",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-12",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-3"
+        },
+        "effectiveDateTime": "2024-03-19T15:35:00-07:00",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-13",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-13",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-3"
+        },
+        "effectiveDateTime": "2024-03-19T15:35:00-07:00",
+        "valueQuantity": {
+          "value": 144.1,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-14",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-14",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-3"
+        },
+        "effectiveDateTime": "2024-03-19T15:35:00-07:00",
+        "valueQuantity": {
+          "value": 35.3,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-15",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-15",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-3"
+        },
+        "effectiveDateTime": "2024-03-19T15:35:00-07:00",
+        "valueQuantity": {
+          "value": 17,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-16",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-16",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "effectiveDateTime": "2025-03-11T15:05:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 106,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 66,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-17",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-17",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "effectiveDateTime": "2025-03-11T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 86,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-18",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-18",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "effectiveDateTime": "2025-03-11T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 147.6,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-19",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-19",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "effectiveDateTime": "2025-03-11T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 37.5,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-20",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-20",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-4"
+        },
+        "effectiveDateTime": "2025-03-11T15:05:00-07:00",
+        "valueQuantity": {
+          "value": 17.2,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-21",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-21",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "effectiveDateTime": "2025-11-04T16:05:00-08:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 106,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 68,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-22",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-22",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "effectiveDateTime": "2025-11-04T16:05:00-08:00",
+        "valueQuantity": {
+          "value": 90,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-23",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-23",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "effectiveDateTime": "2025-11-04T16:05:00-08:00",
+        "valueQuantity": {
+          "value": 150.2,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-24",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-24",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "effectiveDateTime": "2025-11-04T16:05:00-08:00",
+        "valueQuantity": {
+          "value": 39.4,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-25",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-25",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-5"
+        },
+        "effectiveDateTime": "2025-11-04T16:05:00-08:00",
+        "valueQuantity": {
+          "value": 17.5,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-26",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-26",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-6"
+        },
+        "effectiveDateTime": "2026-11-10T15:35:00-08:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 108,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 68,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-27",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-27",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-6"
+        },
+        "effectiveDateTime": "2026-11-10T15:35:00-08:00",
+        "valueQuantity": {
+          "value": 92,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-28",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-28",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-6"
+        },
+        "effectiveDateTime": "2026-11-10T15:35:00-08:00",
+        "valueQuantity": {
+          "value": 152.4,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-29",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-29",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-6"
+        },
+        "effectiveDateTime": "2026-11-10T15:35:00-08:00",
+        "valueQuantity": {
+          "value": 41,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/daniel-kim-obs-30",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "daniel-kim-obs-30",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "encounter": {
+          "reference": "Encounter/daniel-kim-enc-6"
+        },
+        "effectiveDateTime": "2026-11-10T15:35:00-08:00",
+        "valueQuantity": {
+          "value": 17.7,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/daniel-kim-doc-1",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "daniel-kim-doc-1",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "date": "2025-03-11T16:00:00-07:00",
+        "author": [
+          {
+            "display": "Dr. Rachel Nguyen"
+          }
+        ],
+        "description": "Well-child visit note - 11 years",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Well-child visit note - 11 years",
+              "data": "V0VMTC1DSElMRCBWSVNJVCAtIDExIHllYXJzClBhdGllbnQ6IERhbmllbCBKb29uIEtpbSB8IERPQjogMjAxNC0wMi0xNyB8IE1STjogRUgtNTg3MjMwCkRhdGUgb2Ygc2VydmljZTogMjAyNS0wMy0xMSB8IFByb3ZpZGVyOiBEci4gUmFjaGVsIE5ndXllbiB8IEFjY29tcGFuaWVkIGJ5IG1vdGhlcgoKU1VCSkVDVElWRQoxMS15ZWFyLW9sZCBib3kgd2l0aCBBREhELCBjb21iaW5lZCB0eXBlLCBtaWxkIGludGVybWl0dGVudCBhc3RobWEsIGFuZCBwZWFudXQgYWxsZXJneS4gRG9pbmcgd2VsbCBpbiA1dGggZ3JhZGUgb24gbWV0aHlscGhlbmlkYXRlIEVSIDI3IG1nIGVhY2ggbW9ybmluZzsgdGVhY2hlcnMgcmVwb3J0IGJldHRlciBmb2N1cy4gQXBwZXRpdGUgcmVkdWNlZCBhdCBsdW5jaCBidXQgZWF0cyB3ZWxsIGF0IGRpbm5lci4gU2xlZXBzIGFib3V0IDkgaG91cnMuIFVzZXMgYWxidXRlcm9sIGFib3V0IG9uY2UgYSBtb250aCwgbW9zdGx5IGJlZm9yZSBzb2NjZXIuIE5vIGFjY2lkZW50YWwgcGVhbnV0IGV4cG9zdXJlcyBpbiB0aGUgcGFzdCB5ZWFyOyBzY2hvb2wgaGFzIGFuIGVwaW5lcGhyaW5lIGF1dG8taW5qZWN0b3IgYW5kIGFsbGVyZ3kgYWN0aW9uIHBsYW4gb24gZmlsZS4KCk9CSkVDVElWRQpIZWlnaHQgMTQ3LjYgY20sIHdlaWdodCAzNy41IGtnLCBCTUkgMTcuMi4gQlAgMTA2LzY2LCBIUiA4Ni4gTm9ybWFsIGV4YW07IGx1bmdzIGNsZWFyLiBUYW5uZXIgc3RhZ2UgMS4KCkFTU0VTU01FTlQgQU5EIFBMQU4KMS4gV2VsbCBjaGlsZCwgMTEgeWVhcnM6IGdyb3d0aCB0cmFja2luZyBhbG9uZyBjdXJ2ZXMuIEFudGljaXBhdG9yeSBndWlkYW5jZSBvbiBzY3JlZW4gdGltZSwgc2xlZXAsIGFuZCBoZWxtZXQgdXNlLgoyLiBJbW11bml6YXRpb25zOiBUZGFwLCBNZW5BQ1dZLCBhbmQgSFBWIGRvc2UgMSBnaXZlbiB0b2RheTsgdG9sZXJhdGVkIHdlbGwuIEhQViBkb3NlIDIgZHVlIGluIDYtMTIgbW9udGhzLgozLiBBREhELCBjb21iaW5lZCB0eXBlOiBzdGFibGU7IGNvbnRpbnVlIG1ldGh5bHBoZW5pZGF0ZSBFUiAyNyBtZyBldmVyeSBtb3JuaW5nLiBNb25pdG9yIGFwcGV0aXRlLCB3ZWlnaHQsIEJQLCBhbmQgSFIuCjQuIE1pbGQgaW50ZXJtaXR0ZW50IGFzdGhtYTogY29udGludWUgYWxidXRlcm9sIGFzIG5lZWRlZCwgaW5jbHVkaW5nIGJlZm9yZSBleGVyY2lzZS4KNS4gUGVhbnV0IGFsbGVyZ3k6IGF1dG8taW5qZWN0b3IgdXNlIGFuZCBzY2hvb2wgYWN0aW9uIHBsYW4gcmV2aWV3ZWQuClJldHVybiBpbiA2IG1vbnRocyBmb3IgQURIRCBmb2xsb3ctdXAu"
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/daniel-kim-enc-4"
+            }
+          ],
+          "period": {
+            "start": "2025-03-11T15:00:00-07:00"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/daniel-kim-doc-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "daniel-kim-doc-2",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/daniel-kim"
+        },
+        "date": "2026-11-10T16:10:00-08:00",
+        "author": [
+          {
+            "display": "Dr. Rachel Nguyen"
+          }
+        ],
+        "description": "Progress note - ADHD medication follow-up",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Progress note - ADHD medication follow-up",
+              "data": "UFJPR1JFU1MgTk9URSAtIEFESEQgbWVkaWNhdGlvbiBmb2xsb3ctdXAKUGF0aWVudDogRGFuaWVsIEpvb24gS2ltIHwgRE9COiAyMDE0LTAyLTE3IHwgTVJOOiBFSC01ODcyMzAKRGF0ZSBvZiBzZXJ2aWNlOiAyMDI2LTExLTEwIHwgUHJvdmlkZXI6IERyLiBSYWNoZWwgTmd1eWVuIHwgQWNjb21wYW5pZWQgYnkgZmF0aGVyCgpTVUJKRUNUSVZFCjEyLXllYXItb2xkIGJveSB3aXRoIEFESEQsIGNvbWJpbmVkIHR5cGUsIG9uIG1ldGh5bHBoZW5pZGF0ZSBFUiAyNyBtZyBldmVyeSBtb3JuaW5nLCBzZWVuIGZvciBtZWRpY2F0aW9uIGZvbGxvdy11cC4gU3RhcnRlZCA3dGggZ3JhZGUgdGhpcyBmYWxsOyBtb3N0bHkgQiBncmFkZXMgYW5kIHBvc2l0aXZlIHRlYWNoZXIgZmVlZGJhY2suIEZhdGhlciByZXBvcnRzIGdvb2QgZm9jdXMgdGhyb3VnaCB0aGUgc2Nob29sIGRheSB3aXRoIHNvbWUgaXJyaXRhYmlsaXR5IGluIHRoZSBsYXRlIGFmdGVybm9vbi4gTG93ZXIgYXBwZXRpdGUgYXQgbHVuY2gsIGVhdHMgYSBsYXJnZSBkaW5uZXIuIEZhbGxzIGFzbGVlcCBieSAxMCBwbS4gTm8gY2hlc3QgcGFpbiwgcGFscGl0YXRpb25zLCBvciBmYWludGluZy4gQXN0aG1hIHF1aWV0OyBhbGJ1dGVyb2wgdXNlZCB0d2ljZSBzaW5jZSBzdW1tZXIuIE5vIGFsbGVyZ2ljIHJlYWN0aW9uczsgY2FycmllcyBoaXMgZXBpbmVwaHJpbmUgYXV0by1pbmplY3Rvci4KCk9CSkVDVElWRQpIZWlnaHQgMTUyLjQgY20sIHdlaWdodCA0MS4wIGtnLCBCTUkgMTcuNy4gQlAgMTA4LzY4LCBIUiA5Mi4gV2VsbC1hcHBlYXJpbmcsIHJlZ3VsYXIgcmh5dGhtLCBsdW5ncyBjbGVhci4KCkFTU0VTU01FTlQgQU5EIFBMQU4KMS4gQURIRCwgY29tYmluZWQgdHlwZTogZ29vZCByZXNwb25zZTsgZ3Jvd3RoIGFuZCB2aXRhbHMgYWNjZXB0YWJsZS4gQ29udGludWUgbWV0aHlscGhlbmlkYXRlIEVSIDI3IG1nIGVhY2ggbW9ybmluZzsgbmV3IHByZXNjcmlwdGlvbiBzZW50LiBTdWdnZXN0ZWQgYW4gYWZ0ZXJub29uIHByb3RlaW4gc25hY2sgZm9yIHJlYm91bmQgaXJyaXRhYmlsaXR5LgoyLiBNaWxkIGludGVybWl0dGVudCBhc3RobWE6IHdlbGwgY29udHJvbGxlZDsgY29udGludWUgYWxidXRlcm9sIGFzIG5lZWRlZC4KMy4gUGVhbnV0IGFsbGVyZ3k6IGNvbnRpbnVlIGVwaW5lcGhyaW5lIGF1dG8taW5qZWN0b3I7IHNjaG9vbCBhY3Rpb24gcGxhbiBjdXJyZW50LgpSZXR1cm4gaW4gMyBtb250aHMgZm9yIG1lZGljYXRpb24gY2hlY2su"
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/daniel-kim-enc-6"
+            }
+          ],
+          "period": {
+            "start": "2026-11-10T15:30:00-08:00"
+          }
+        }
+      }
+    }
+  ]
+}

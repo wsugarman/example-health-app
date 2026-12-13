@@ -1,0 +1,3005 @@
+{
+  "resourceType": "Bundle",
+  "id": "priya-raman-bundle",
+  "meta": {
+    "tag": [
+      {
+        "system": "https://example-health.test/tags",
+        "code": "synthetic",
+        "display": "Synthetic test data"
+      }
+    ]
+  },
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example-health.test/fhir/Patient/priya-raman",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "priya-raman",
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "text": "MRN"
+            },
+            "system": "https://example-health.test/mrn",
+            "value": "EH-452871"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Raman",
+            "given": [
+              "Priya"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-06-11",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "555-0188",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "priya.raman@example.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2604 Bluebonnet Ridge Dr"
+            ],
+            "city": "Austin",
+            "state": "TX",
+            "postalCode": "78704",
+            "country": "US"
+          }
+        ],
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "en-US"
+                }
+              ],
+              "text": "English"
+            },
+            "preferred": true
+          }
+        ],
+        "generalPractitioner": [
+          {
+            "display": "Dr. Megan Liu"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/priya-raman-enc-1",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "priya-raman-enc-1",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Annual preventive visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Megan Liu"
+            }
+          }
+        ],
+        "period": {
+          "start": "2023-09-19T09:00:00-05:00",
+          "end": "2023-09-19T09:30:00-05:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Annual preventive visit; hypothyroidism monitoring"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health South Austin Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/priya-raman-enc-2",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "priya-raman-enc-2",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Migraine follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Megan Liu"
+            }
+          }
+        ],
+        "period": {
+          "start": "2025-02-11T15:30:00-06:00",
+          "end": "2025-02-11T15:50:00-06:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Migraine follow-up; medication refills"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health South Austin Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/priya-raman-enc-3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "priya-raman-enc-3",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Problem-focused visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Megan Liu"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-03-10T10:00:00-05:00",
+          "end": "2026-03-10T10:30:00-05:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Fatigue, heavier menstrual periods, cold intolerance"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health South Austin Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/priya-raman-enc-4",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "priya-raman-enc-4",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "VR",
+          "display": "virtual"
+        },
+        "type": [
+          {
+            "text": "Telehealth visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Megan Liu"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-04-07T12:00:00-05:00",
+          "end": "2026-04-07T12:15:00-05:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Review of thyroid and anemia lab results"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health South Austin Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/priya-raman-enc-5",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "priya-raman-enc-5",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Follow-up visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Megan Liu"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-06-02T08:30:00-05:00",
+          "end": "2026-06-02T08:50:00-05:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Thyroid and anemia follow-up labs"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health South Austin Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/priya-raman-enc-6",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "priya-raman-enc-6",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Follow-up visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Megan Liu"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-10-13T09:00:00-05:00",
+          "end": "2026-10-13T09:30:00-05:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Hypothyroidism and iron deficiency anemia follow-up; influenza vaccination"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health South Austin Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/priya-raman-cond-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "priya-raman-cond-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "40930008",
+              "display": "Hypothyroidism"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E03.9",
+              "display": "Hypothyroidism, unspecified"
+            }
+          ],
+          "text": "Hypothyroidism"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "onsetDateTime": "2019-08-20",
+        "recordedDate": "2019-08-20",
+        "note": [
+          {
+            "text": "TPO antibody positive at diagnosis. Levothyroxine increased from 50 to 75 mcg in 04/2026."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/priya-raman-cond-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "priya-raman-cond-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "87522002",
+              "display": "Iron deficiency anemia"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "D50.9",
+              "display": "Iron deficiency anemia, unspecified"
+            }
+          ],
+          "text": "Iron deficiency anemia"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "onsetDateTime": "2026-03-10",
+        "recordedDate": "2026-03-10T16:30:00-05:00",
+        "note": [
+          {
+            "text": "Hemoglobin 10.4 g/dL and ferritin 8 ng/mL in 03/2026; attributed to heavy menstrual bleeding. No GI symptoms."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/priya-raman-cond-3",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "priya-raman-cond-3",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "56097005",
+              "display": "Migraine without aura"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "G43.009",
+              "display": "Migraine without aura, not intractable, without status migrainosus"
+            }
+          ],
+          "text": "Migraine without aura"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "onsetDateTime": "2010-09-01",
+        "recordedDate": "2014-06-03",
+        "note": [
+          {
+            "text": "About 2-3 migraine days per month; responds to sumatriptan."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/priya-raman-med-1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "priya-raman-med-1",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "966222",
+              "display": "levothyroxine sodium 0.075 MG Oral Tablet"
+            }
+          ],
+          "text": "Levothyroxine 75 mcg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-4"
+        },
+        "authoredOn": "2026-04-07T12:12:00-05:00",
+        "requester": {
+          "display": "Dr. Megan Liu"
+        },
+        "reasonCode": [
+          {
+            "text": "Hypothyroidism (dose increased from 50 mcg; TSH 7.8)"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (75 mcg) by mouth every morning on an empty stomach, 30-60 minutes before breakfast. Separate from iron by at least 4 hours."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/priya-raman-med-2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "priya-raman-med-2",
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "966221",
+              "display": "levothyroxine sodium 0.05 MG Oral Tablet"
+            }
+          ],
+          "text": "Levothyroxine 50 mcg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-2"
+        },
+        "authoredOn": "2025-02-11T15:45:00-06:00",
+        "requester": {
+          "display": "Dr. Megan Liu"
+        },
+        "reasonCode": [
+          {
+            "text": "Hypothyroidism"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (50 mcg) by mouth every morning on an empty stomach"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/priya-raman-med-3",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "priya-raman-med-3",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "310325",
+              "display": "ferrous sulfate 325 MG Oral Tablet"
+            }
+          ],
+          "text": "Ferrous sulfate 325 mg (65 mg elemental iron) oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "authoredOn": "2026-03-10T16:45:00-05:00",
+        "requester": {
+          "display": "Dr. Megan Liu"
+        },
+        "reasonCode": [
+          {
+            "text": "Iron deficiency anemia"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet by mouth every other day with vitamin C or orange juice"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/priya-raman-med-4",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "priya-raman-med-4",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "313161",
+              "display": "sumatriptan 50 MG Oral Tablet"
+            }
+          ],
+          "text": "Sumatriptan 50 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-2"
+        },
+        "authoredOn": "2025-02-11T15:45:00-06:00",
+        "requester": {
+          "display": "Dr. Megan Liu"
+        },
+        "reasonCode": [
+          {
+            "text": "Migraine without aura"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet by mouth at migraine onset; may repeat once after 2 hours if needed. Maximum 200 mg in 24 hours.",
+            "asNeededBoolean": true
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/priya-raman-imm-1",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "priya-raman-imm-1",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "140",
+              "display": "Influenza, seasonal, injectable, preservative free"
+            }
+          ],
+          "text": "Influenza vaccine (2026-2027 season)"
+        },
+        "patient": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "occurrenceDateTime": "2026-10-13T09:25:00-05:00",
+        "primarySource": true,
+        "lotNumber": "FLU2609R"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/priya-raman-imm-2",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "priya-raman-imm-2",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "62",
+              "display": "HPV, quadrivalent"
+            }
+          ],
+          "text": "HPV vaccine (quadrivalent), dose 3 - series complete"
+        },
+        "patient": {
+          "reference": "Patient/priya-raman"
+        },
+        "occurrenceDateTime": "2011-03-15T10:30:00-05:00",
+        "primarySource": true,
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 3,
+            "seriesDosesPositiveInt": 3
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/priya-raman-imm-3",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "priya-raman-imm-3",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "115",
+              "display": "Tdap"
+            }
+          ],
+          "text": "Tdap"
+        },
+        "patient": {
+          "reference": "Patient/priya-raman"
+        },
+        "occurrenceDateTime": "2022-05-24T14:00:00-05:00",
+        "primarySource": true,
+        "lotNumber": "TDP22A17"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-1"
+        },
+        "effectiveDateTime": "2023-09-19T09:05:00-05:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 110,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 70,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-2",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-1"
+        },
+        "effectiveDateTime": "2023-09-19T09:05:00-05:00",
+        "valueQuantity": {
+          "value": 70,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-3",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-1"
+        },
+        "effectiveDateTime": "2023-09-19T09:05:00-05:00",
+        "valueQuantity": {
+          "value": 163,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-4",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-4",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-1"
+        },
+        "effectiveDateTime": "2023-09-19T09:05:00-05:00",
+        "valueQuantity": {
+          "value": 57.8,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-5",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-1"
+        },
+        "effectiveDateTime": "2023-09-19T09:05:00-05:00",
+        "valueQuantity": {
+          "value": 21.8,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-6",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-6",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3016-3",
+              "display": "Thyrotropin [Units/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "TSH"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-1"
+        },
+        "effectiveDateTime": "2023-09-19T09:20:00-05:00",
+        "valueQuantity": {
+          "value": 2.8,
+          "unit": "mIU/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "m[IU]/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.45,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "high": {
+              "value": 4.5,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "text": "0.45-4.50 mIU/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-7",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-7",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-2"
+        },
+        "effectiveDateTime": "2025-02-11T15:35:00-06:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 112,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 72,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-8",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-8",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-2"
+        },
+        "effectiveDateTime": "2025-02-11T15:35:00-06:00",
+        "valueQuantity": {
+          "value": 72,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-9",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-9",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-2"
+        },
+        "effectiveDateTime": "2025-02-11T15:35:00-06:00",
+        "valueQuantity": {
+          "value": 58.2,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-10",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-10",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-2"
+        },
+        "effectiveDateTime": "2025-02-11T15:35:00-06:00",
+        "valueQuantity": {
+          "value": 21.9,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-11",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-11",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:05:00-05:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 108,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 68,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-12",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-12",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:05:00-05:00",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-13",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-13",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:05:00-05:00",
+        "valueQuantity": {
+          "value": 36.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-14",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-14",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:05:00-05:00",
+        "valueQuantity": {
+          "value": 57.6,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-15",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-15",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:05:00-05:00",
+        "valueQuantity": {
+          "value": 21.7,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-16",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-16",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3016-3",
+              "display": "Thyrotropin [Units/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "TSH"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:20:00-05:00",
+        "valueQuantity": {
+          "value": 7.8,
+          "unit": "mIU/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "m[IU]/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.45,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "high": {
+              "value": 4.5,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "text": "0.45-4.50 mIU/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-17",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-17",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3024-7",
+              "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Free T4"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:20:00-05:00",
+        "valueQuantity": {
+          "value": 0.84,
+          "unit": "ng/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.82,
+              "unit": "ng/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/dL"
+            },
+            "high": {
+              "value": 1.77,
+              "unit": "ng/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/dL"
+            },
+            "text": "0.82-1.77 ng/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-18",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-18",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:20:00-05:00",
+        "valueQuantity": {
+          "value": 10.4,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 15.5,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "text": "12.0-15.5 g/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-19",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-19",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "787-2",
+              "display": "MCV [Entitic volume] by Automated count"
+            }
+          ],
+          "text": "MCV"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:20:00-05:00",
+        "valueQuantity": {
+          "value": 74,
+          "unit": "fL",
+          "system": "http://unitsofmeasure.org",
+          "code": "fL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 80,
+              "unit": "fL",
+              "system": "http://unitsofmeasure.org",
+              "code": "fL"
+            },
+            "high": {
+              "value": 100,
+              "unit": "fL",
+              "system": "http://unitsofmeasure.org",
+              "code": "fL"
+            },
+            "text": "80-100 fL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-20",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-20",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2276-4",
+              "display": "Ferritin [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Ferritin"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-3"
+        },
+        "effectiveDateTime": "2026-03-10T10:20:00-05:00",
+        "valueQuantity": {
+          "value": 8,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 15,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 150,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "text": "15-150 ng/mL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-21",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-21",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:35:00-05:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 110,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 70,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-22",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-22",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:35:00-05:00",
+        "valueQuantity": {
+          "value": 76,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-23",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-23",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:35:00-05:00",
+        "valueQuantity": {
+          "value": 58,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-24",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-24",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3016-3",
+              "display": "Thyrotropin [Units/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "TSH"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:50:00-05:00",
+        "valueQuantity": {
+          "value": 4.1,
+          "unit": "mIU/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "m[IU]/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.45,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "high": {
+              "value": 4.5,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "text": "0.45-4.50 mIU/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-25",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-25",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3024-7",
+              "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Free T4"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:50:00-05:00",
+        "valueQuantity": {
+          "value": 1.1,
+          "unit": "ng/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.82,
+              "unit": "ng/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/dL"
+            },
+            "high": {
+              "value": 1.77,
+              "unit": "ng/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/dL"
+            },
+            "text": "0.82-1.77 ng/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-26",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-26",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:50:00-05:00",
+        "valueQuantity": {
+          "value": 11.6,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 15.5,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "text": "12.0-15.5 g/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-27",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-27",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "787-2",
+              "display": "MCV [Entitic volume] by Automated count"
+            }
+          ],
+          "text": "MCV"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:50:00-05:00",
+        "valueQuantity": {
+          "value": 79,
+          "unit": "fL",
+          "system": "http://unitsofmeasure.org",
+          "code": "fL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 80,
+              "unit": "fL",
+              "system": "http://unitsofmeasure.org",
+              "code": "fL"
+            },
+            "high": {
+              "value": 100,
+              "unit": "fL",
+              "system": "http://unitsofmeasure.org",
+              "code": "fL"
+            },
+            "text": "80-100 fL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-28",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-28",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2276-4",
+              "display": "Ferritin [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Ferritin"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-5"
+        },
+        "effectiveDateTime": "2026-06-02T08:50:00-05:00",
+        "valueQuantity": {
+          "value": 22,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 15,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 150,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "text": "15-150 ng/mL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-29",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-29",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:05:00-05:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 112,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 70,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-30",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-30",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:05:00-05:00",
+        "valueQuantity": {
+          "value": 72,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-31",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-31",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:05:00-05:00",
+        "valueQuantity": {
+          "value": 58.4,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-32",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-32",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:05:00-05:00",
+        "valueQuantity": {
+          "value": 22,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-33",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-33",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3016-3",
+              "display": "Thyrotropin [Units/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "TSH"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:20:00-05:00",
+        "valueQuantity": {
+          "value": 2.3,
+          "unit": "mIU/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "m[IU]/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.45,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "high": {
+              "value": 4.5,
+              "unit": "mIU/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "m[IU]/L"
+            },
+            "text": "0.45-4.50 mIU/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-34",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-34",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3024-7",
+              "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Free T4"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:20:00-05:00",
+        "valueQuantity": {
+          "value": 1.3,
+          "unit": "ng/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.82,
+              "unit": "ng/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/dL"
+            },
+            "high": {
+              "value": 1.77,
+              "unit": "ng/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/dL"
+            },
+            "text": "0.82-1.77 ng/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-35",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-35",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:20:00-05:00",
+        "valueQuantity": {
+          "value": 12.4,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 15.5,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "text": "12.0-15.5 g/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-36",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-36",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "787-2",
+              "display": "MCV [Entitic volume] by Automated count"
+            }
+          ],
+          "text": "MCV"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:20:00-05:00",
+        "valueQuantity": {
+          "value": 84,
+          "unit": "fL",
+          "system": "http://unitsofmeasure.org",
+          "code": "fL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 80,
+              "unit": "fL",
+              "system": "http://unitsofmeasure.org",
+              "code": "fL"
+            },
+            "high": {
+              "value": 100,
+              "unit": "fL",
+              "system": "http://unitsofmeasure.org",
+              "code": "fL"
+            },
+            "text": "80-100 fL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/priya-raman-obs-37",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "priya-raman-obs-37",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2276-4",
+              "display": "Ferritin [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Ferritin"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "encounter": {
+          "reference": "Encounter/priya-raman-enc-6"
+        },
+        "effectiveDateTime": "2026-10-13T09:20:00-05:00",
+        "valueQuantity": {
+          "value": 41,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 15,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 150,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "text": "15-150 ng/mL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/priya-raman-doc-1",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "priya-raman-doc-1",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "date": "2026-04-07T12:25:00-05:00",
+        "author": [
+          {
+            "display": "Dr. Megan Liu"
+          }
+        ],
+        "description": "Telehealth progress note - lab results review",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Telehealth progress note - lab results review",
+              "data": "VEVMRUhFQUxUSCBQUk9HUkVTUyBOT1RFICh2aWRlbyB2aXNpdCkgLSBMYWIgcmVzdWx0cyByZXZpZXcKUGF0aWVudDogUHJpeWEgUmFtYW4gfCBET0I6IDE5OTItMDYtMTEgfCBNUk46IEVILTQ1Mjg3MQpEYXRlIG9mIHNlcnZpY2U6IDIwMjYtMDQtMDcgfCBQcm92aWRlcjogRHIuIE1lZ2FuIExpdQoKU1VCSkVDVElWRQozMy15ZWFyLW9sZCB3b21hbiB3aXRoIGh5cG90aHlyb2lkaXNtIGFuZCBtaWdyYWluZSB3aXRob3V0IGF1cmEsIHNlZW4gMDMvMTAgZm9yIGZhdGlndWUgYW5kIGhlYXZpZXIgcGVyaW9kcy4gU3RhcnRlZCBmZXJyb3VzIHN1bGZhdGUgMzI1IG1nIGV2ZXJ5IG90aGVyIGRheSBvbiAwMy8xMDsgbWlsZCBjb25zdGlwYXRpb24sIG90aGVyd2lzZSB0b2xlcmF0aW5nIGl0LiBGYXRpZ3VlIHNsaWdodGx5IGJldHRlci4gVGFrZXMgbGV2b3RoeXJveGluZSA1MCBtY2cgZXZlcnkgbW9ybmluZyBvbiBhbiBlbXB0eSBzdG9tYWNoIHdpdGggbm8gbWlzc2VkIGRvc2VzLiBNaWdyYWluZXMgc3RhYmxlIGF0IDItMyBwZXIgbW9udGg7IHN1bWF0cmlwdGFuIGVmZmVjdGl2ZS4KCk9CSkVDVElWRQpXZWxsLWFwcGVhcmluZyBvbiB2aWRlby4KTGFicyAwMy8xMC8yMDI2OiBUU0ggNy44IG1JVS9MIChoaWdoKSwgZnJlZSBUNCAwLjg0IG5nL2RMLCBoZW1vZ2xvYmluIDEwLjQgZy9kTCAobG93KSwgTUNWIDc0IGZMIChsb3cpLCBmZXJyaXRpbiA4IG5nL21MIChsb3cpLgoKQVNTRVNTTUVOVCBBTkQgUExBTgoxLiBIeXBvdGh5cm9pZGlzbSwgdW5kZXJ0cmVhdGVkOiBpbmNyZWFzZSBsZXZvdGh5cm94aW5lIGZyb20gNTAgbWNnIHRvIDc1IG1jZyBkYWlseS4gVGFrZSBhdCBsZWFzdCA0IGhvdXJzIGFwYXJ0IGZyb20gaXJvbi4gUmVjaGVjayBUU0ggYW5kIGZyZWUgVDQgaW4gOCB3ZWVrcy4KMi4gSXJvbiBkZWZpY2llbmN5IGFuZW1pYSwgbGlrZWx5IGZyb20gaGVhdnkgbWVuc3RydWFsIGJsZWVkaW5nOiBjb250aW51ZSBmZXJyb3VzIHN1bGZhdGUgZXZlcnkgb3RoZXIgZGF5IHdpdGggdml0YW1pbiBDOyByZWNoZWNrIENCQyBhbmQgZmVycml0aW4gaW4gOCB3ZWVrcy4gR3luZWNvbG9neSByZWZlcnJhbCBvZmZlcmVkIGZvciBoZWF2eSBwZXJpb2RzOyBzaGUgd2lsbCBjb25zaWRlci4KMy4gTWlncmFpbmUgd2l0aG91dCBhdXJhOiBzdGFibGU7IGNvbnRpbnVlIHN1bWF0cmlwdGFuIDUwIG1nIGFzIG5lZWRlZCwgZmV3ZXIgdGhhbiAxMCBkYXlzIHBlciBtb250aC4KRm9sbG93IHVwIGluIDggd2Vla3Mgd2l0aCBsYWJzLg=="
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/priya-raman-enc-4"
+            }
+          ],
+          "period": {
+            "start": "2026-04-07T12:00:00-05:00"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/priya-raman-doc-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "priya-raman-doc-2",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/priya-raman"
+        },
+        "date": "2026-10-13T09:55:00-05:00",
+        "author": [
+          {
+            "display": "Dr. Megan Liu"
+          }
+        ],
+        "description": "Progress note - thyroid and anemia follow-up",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Progress note - thyroid and anemia follow-up",
+              "data": "UFJPR1JFU1MgTk9URSAtIEZvbGxvdy11cApQYXRpZW50OiBQcml5YSBSYW1hbiB8IERPQjogMTk5Mi0wNi0xMSB8IE1STjogRUgtNDUyODcxCkRhdGUgb2Ygc2VydmljZTogMjAyNi0xMC0xMyB8IFByb3ZpZGVyOiBEci4gTWVnYW4gTGl1CgpTVUJKRUNUSVZFCjM0LXllYXItb2xkIHdvbWFuIHdpdGggaHlwb3RoeXJvaWRpc20gYW5kIGlyb24gZGVmaWNpZW5jeSBhbmVtaWEuIEVuZXJneSBtdWNoIGltcHJvdmVkIHNpbmNlIHNwcmluZy4gVGFraW5nIGxldm90aHlyb3hpbmUgNzUgbWNnIGRhaWx5LCBzZXBhcmF0ZWQgZnJvbSBpcm9uLiBGZXJyb3VzIHN1bGZhdGUgZXZlcnkgb3RoZXIgZGF5OyBtaWxkIGNvbnN0aXBhdGlvbiBjb250cm9sbGVkIHdpdGggZmliZXIuIFBlcmlvZHMgbGlnaHRlciBzaW5jZSBzdW1tZXIuIE1pZ3JhaW5lcyAxLTIgcGVyIG1vbnRoLCBzdW1hdHJpcHRhbiBlZmZlY3RpdmUuIE5vIHBhbHBpdGF0aW9ucyBvciBoZWF0IGludG9sZXJhbmNlLgoKT0JKRUNUSVZFCkJQIDExMi83MCwgSFIgNzIsIHdlaWdodCA1OC40IGtnLCBCTUkgMjIuIFRoeXJvaWQgbm90IGVubGFyZ2VkLgpMYWJzIHRvZGF5OiBUU0ggMi4zIG1JVS9MICg0LjEgaW4gSnVuZSwgNy44IGluIE1hcmNoKS4gRnJlZSBUNCAxLjMgbmcvZEwuIEhlbW9nbG9iaW4gMTIuNCBnL2RMICgxMS42IGluIEp1bmUsIDEwLjQgaW4gTWFyY2gpLiBNQ1YgODQgZkwuIEZlcnJpdGluIDQxIG5nL21MICgyMiBpbiBKdW5lLCA4IGluIE1hcmNoKS4KCkFTU0VTU01FTlQgQU5EIFBMQU4KMS4gSHlwb3RoeXJvaWRpc206IGV1dGh5cm9pZCBvbiA3NSBtY2c7IGNvbnRpbnVlLiBSZWNoZWNrIFRTSCBpbiA2LTEyIG1vbnRocy4KMi4gSXJvbiBkZWZpY2llbmN5IGFuZW1pYTogaGVtb2dsb2JpbiBub3JtYWxpemVkLiBDb250aW51ZSBmZXJyb3VzIHN1bGZhdGUgZXZlcnkgb3RoZXIgZGF5IGZvciAzIG1vcmUgbW9udGhzIHRvIHJlcGxldGUgc3RvcmVzIChnb2FsIGZlcnJpdGluIGFib3ZlIDUwKSwgdGhlbiByZWNoZWNrIGZlcnJpdGluLgozLiBNaWdyYWluZSB3aXRob3V0IGF1cmE6IHN0YWJsZTsgY29udGludWUgc3VtYXRyaXB0YW4gYXMgbmVlZGVkLgo0LiBIZWFsdGggbWFpbnRlbmFuY2U6IGluZmx1ZW56YSB2YWNjaW5lIGdpdmVuIHRvZGF5LiBUZGFwIGN1cnJlbnQgKDIwMjIpLgpSZXR1cm4gaW4gNiBtb250aHMu"
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/priya-raman-enc-6"
+            }
+          ],
+          "period": {
+            "start": "2026-10-13T09:00:00-05:00"
+          }
+        }
+      }
+    }
+  ]
+}

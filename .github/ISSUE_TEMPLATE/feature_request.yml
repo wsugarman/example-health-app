@@ -1,0 +1,39 @@
+name: Feature request
+description: Propose a change to Example Health. Well-written requests can be assigned directly to Copilot.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tip: write this like a brief for a teammate. Clear user value, scope, and acceptance criteria help both people and Copilot do great work.
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Who is the user, and what are they trying to do?
+      placeholder: As a clinician reviewing a patient before a visit, I want to see which vaccines are overdue so that…
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What should change in the chart UI and/or the AI assistant?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: A checklist that tells us the work is done.
+      placeholder: |
+        - [ ] A new "Immunizations" card shows each vaccine with its date
+        - [ ] The assistant can answer "Is she due for a flu shot?"
+        - [ ] Tests cover the new mapper and tool
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Out of scope and notes
+      description: Anything that should not change, plus links, screenshots, or examples.

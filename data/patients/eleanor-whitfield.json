@@ -1,0 +1,3624 @@
+{
+  "resourceType": "Bundle",
+  "id": "eleanor-whitfield-bundle",
+  "meta": {
+    "tag": [
+      {
+        "system": "https://example-health.test/tags",
+        "code": "synthetic",
+        "display": "Synthetic test data"
+      }
+    ]
+  },
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example-health.test/fhir/Patient/eleanor-whitfield",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "eleanor-whitfield",
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "text": "MRN"
+            },
+            "system": "https://example-health.test/mrn",
+            "value": "EH-310946"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Whitfield",
+            "given": [
+              "Eleanor",
+              "Rose"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1944-01-30",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "555-0123",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "eleanor.whitfield@example.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "41 Harborview Lane"
+            ],
+            "city": "Portland",
+            "state": "ME",
+            "postalCode": "04101",
+            "country": "US"
+          }
+        ],
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "en-US"
+                }
+              ],
+              "text": "English"
+            },
+            "preferred": true
+          }
+        ],
+        "generalPractitioner": [
+          {
+            "display": "Dr. Samuel Hartley"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/eleanor-whitfield-enc-1",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "eleanor-whitfield-enc-1",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Annual wellness visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Samuel Hartley"
+            }
+          }
+        ],
+        "period": {
+          "start": "2023-10-17T10:00:00-04:00",
+          "end": "2023-10-17T10:40:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Medicare annual wellness visit"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Casco Bay Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/eleanor-whitfield-enc-2",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "eleanor-whitfield-enc-2",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Chronic care follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Samuel Hartley"
+            }
+          }
+        ],
+        "period": {
+          "start": "2024-10-15T09:30:00-04:00",
+          "end": "2024-10-15T10:00:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Heart failure and atrial fibrillation follow-up; influenza vaccination"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Casco Bay Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/eleanor-whitfield-enc-3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "eleanor-whitfield-enc-3",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Cardiology follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ingrid Larsen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2025-04-08T13:00:00-04:00",
+          "end": "2025-04-08T13:40:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "HFrEF and atrial fibrillation follow-up; echocardiogram review"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Heart & Vascular Center"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/eleanor-whitfield-enc-4",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "eleanor-whitfield-enc-4",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Post-fall evaluation"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Samuel Hartley"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-05-05T11:00:00-04:00",
+          "end": "2026-05-05T11:30:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Fall at home on 2026-05-02"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Casco Bay Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/eleanor-whitfield-enc-5",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "eleanor-whitfield-enc-5",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Cardiology follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ingrid Larsen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-06-16T13:30:00-04:00",
+          "end": "2026-06-16T14:10:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "HFrEF and atrial fibrillation follow-up"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Heart & Vascular Center"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/eleanor-whitfield-enc-6",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "eleanor-whitfield-enc-6",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Orthopedic consultation"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Marcus Feld"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-09-22T10:15:00-04:00",
+          "end": "2026-09-22T10:45:00-04:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Worsening bilateral knee pain"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Orthopedics & Sports Medicine"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/eleanor-whitfield-enc-7",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "eleanor-whitfield-enc-7",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Heart failure follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ingrid Larsen"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-11-24T14:00:00-05:00",
+          "end": "2026-11-24T14:40:00-05:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Scheduled HFrEF follow-up; increased ankle swelling"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Heart & Vascular Center"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/eleanor-whitfield-cond-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "eleanor-whitfield-cond-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "440059007",
+              "display": "Permanent atrial fibrillation"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I48.21",
+              "display": "Permanent atrial fibrillation"
+            }
+          ],
+          "text": "Permanent atrial fibrillation"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "onsetDateTime": "2018-06-12",
+        "recordedDate": "2018-07-03",
+        "note": [
+          {
+            "text": "Rate-control strategy. CHA2DS2-VASc 4 (age >=75, female sex, heart failure). Anticoagulated with apixaban."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/eleanor-whitfield-cond-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "eleanor-whitfield-cond-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "703272007",
+              "display": "Heart failure with reduced ejection fraction"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I50.22",
+              "display": "Chronic systolic (congestive) heart failure"
+            }
+          ],
+          "text": "Heart failure with reduced ejection fraction (HFrEF)"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "onsetDateTime": "2021-03-09",
+        "recordedDate": "2021-03-09",
+        "note": [
+          {
+            "text": "Echocardiogram 2025-04-08: LVEF 35%, moderate left atrial enlargement. NYHA class II."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/eleanor-whitfield-cond-3",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "eleanor-whitfield-cond-3",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "239873007",
+              "display": "Osteoarthritis of knee"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M17.0",
+              "display": "Bilateral primary osteoarthritis of knee"
+            }
+          ],
+          "text": "Primary osteoarthritis of both knees"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "onsetDateTime": "2014-10-01",
+        "recordedDate": "2015-01-20",
+        "note": [
+          {
+            "text": "Right worse than left."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/eleanor-whitfield-cond-4",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "eleanor-whitfield-cond-4",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "161898004",
+              "display": "Falls"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "Z91.81",
+              "display": "History of falling"
+            }
+          ],
+          "text": "History of fall"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-4"
+        },
+        "onsetDateTime": "2026-05-02",
+        "recordedDate": "2026-05-05T11:25:00-04:00",
+        "note": [
+          {
+            "text": "Fell at home on 2026-05-02 when right knee buckled. No head strike; no fracture on radiographs. On anticoagulation."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/AllergyIntolerance/eleanor-whitfield-alg-1",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "eleanor-whitfield-alg-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "type": "allergy",
+        "category": [
+          "medication"
+        ],
+        "criticality": "low",
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "387406002",
+              "display": "Sulfonamide"
+            }
+          ],
+          "text": "Sulfonamide antibiotics (e.g., sulfamethoxazole)"
+        },
+        "patient": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "recordedDate": "2009-03-17",
+        "reaction": [
+          {
+            "manifestation": [
+              {
+                "text": "Maculopapular rash"
+              }
+            ],
+            "severity": "moderate"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/eleanor-whitfield-med-1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "eleanor-whitfield-med-1",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1364445",
+              "display": "apixaban 5 MG Oral Tablet"
+            }
+          ],
+          "text": "Apixaban 5 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "authoredOn": "2026-06-16T14:05:00-04:00",
+        "requester": {
+          "display": "Dr. Ingrid Larsen"
+        },
+        "reasonCode": [
+          {
+            "text": "Stroke prevention in permanent atrial fibrillation"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (5 mg) by mouth twice daily"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/eleanor-whitfield-med-2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "eleanor-whitfield-med-2",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "866436",
+              "display": "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet"
+            }
+          ],
+          "text": "Metoprolol succinate ER 50 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "authoredOn": "2026-06-16T14:05:00-04:00",
+        "requester": {
+          "display": "Dr. Ingrid Larsen"
+        },
+        "reasonCode": [
+          {
+            "text": "HFrEF; atrial fibrillation rate control"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (50 mg) by mouth once daily"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/eleanor-whitfield-med-3",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "eleanor-whitfield-med-3",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1656349",
+              "display": "sacubitril 49 MG / valsartan 51 MG Oral Tablet"
+            }
+          ],
+          "text": "Sacubitril/valsartan 49/51 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "authoredOn": "2025-04-08T13:35:00-04:00",
+        "requester": {
+          "display": "Dr. Ingrid Larsen"
+        },
+        "reasonCode": [
+          {
+            "text": "Heart failure with reduced ejection fraction"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet by mouth twice daily"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/eleanor-whitfield-med-4",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "eleanor-whitfield-med-4",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "313988",
+              "display": "furosemide 40 MG Oral Tablet"
+            }
+          ],
+          "text": "Furosemide 40 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "authoredOn": "2026-06-16T14:05:00-04:00",
+        "requester": {
+          "display": "Dr. Ingrid Larsen"
+        },
+        "reasonCode": [
+          {
+            "text": "Heart failure - volume management"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (40 mg) by mouth once daily in the morning"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/eleanor-whitfield-med-5",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "eleanor-whitfield-med-5",
+        "status": "active",
+        "intent": "order",
+        "reportedBoolean": true,
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "310965",
+              "display": "ibuprofen 200 MG Oral Tablet"
+            }
+          ],
+          "text": "Ibuprofen 200 mg oral tablet (over-the-counter)"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-6"
+        },
+        "authoredOn": "2026-09-22T10:20:00-04:00",
+        "reasonCode": [
+          {
+            "text": "Knee osteoarthritis pain"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 2 tablets (400 mg) by mouth up to 3 times daily as needed for knee pain (patient-reported OTC use)",
+            "asNeededBoolean": true
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/eleanor-whitfield-imm-1",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "eleanor-whitfield-imm-1",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "135",
+              "display": "Influenza, high dose seasonal, preservative-free"
+            }
+          ],
+          "text": "Influenza vaccine, high-dose (2024-2025 season)"
+        },
+        "patient": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-2"
+        },
+        "occurrenceDateTime": "2024-10-15T09:55:00-04:00",
+        "primarySource": true,
+        "lotNumber": "FHD2408P"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/eleanor-whitfield-imm-2",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "eleanor-whitfield-imm-2",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "216",
+              "display": "Pneumococcal conjugate vaccine, 20-valent (PCV20)"
+            }
+          ],
+          "text": "Pneumococcal conjugate vaccine (PCV20)"
+        },
+        "patient": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "occurrenceDateTime": "2023-10-17T10:35:00-04:00",
+        "primarySource": true,
+        "lotNumber": "PCV23J19"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/eleanor-whitfield-imm-3",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "eleanor-whitfield-imm-3",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "187",
+              "display": "Zoster vaccine recombinant"
+            }
+          ],
+          "text": "Shingrix (zoster vaccine recombinant), dose 1"
+        },
+        "patient": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "occurrenceDateTime": "2022-04-12T14:10:00-04:00",
+        "primarySource": true,
+        "lotNumber": "SHX22B33",
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 1,
+            "seriesDosesPositiveInt": 2
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/eleanor-whitfield-imm-4",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "eleanor-whitfield-imm-4",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "187",
+              "display": "Zoster vaccine recombinant"
+            }
+          ],
+          "text": "Shingrix (zoster vaccine recombinant), dose 2"
+        },
+        "patient": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "occurrenceDateTime": "2022-07-19T13:40:00-04:00",
+        "primarySource": true,
+        "lotNumber": "SHX22E61",
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 2,
+            "seriesDosesPositiveInt": 2
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/eleanor-whitfield-imm-5",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "eleanor-whitfield-imm-5",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "309",
+              "display": "COVID-19, mRNA, LNP-S, PF, tris-sucrose, 30 mcg/0.3 mL dose"
+            }
+          ],
+          "text": "COVID-19 vaccine, mRNA (2025-2026 formula)"
+        },
+        "patient": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "occurrenceDateTime": "2025-09-23T11:20:00-04:00",
+        "primarySource": true,
+        "lotNumber": "CV25D42"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:05:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 118,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 72,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-2",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 76,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-3",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 160,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-4",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-4",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 61,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-5",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:05:00-04:00",
+        "valueQuantity": {
+          "value": 23.8,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-6",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-6",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:20:00-04:00",
+        "valueQuantity": {
+          "value": 1.1,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-7",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-7",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:20:00-04:00",
+        "valueQuantity": {
+          "value": 4.2,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-8",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-8",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-1"
+        },
+        "effectiveDateTime": "2023-10-17T10:20:00-04:00",
+        "valueQuantity": {
+          "value": 12.1,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 15.5,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "text": "12.0-15.5 g/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-9",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-9",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-2"
+        },
+        "effectiveDateTime": "2024-10-15T09:35:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 116,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 70,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-10",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-10",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-2"
+        },
+        "effectiveDateTime": "2024-10-15T09:35:00-04:00",
+        "valueQuantity": {
+          "value": 72,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-11",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-11",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-2"
+        },
+        "effectiveDateTime": "2024-10-15T09:35:00-04:00",
+        "valueQuantity": {
+          "value": 61.2,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-12",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-12",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-2"
+        },
+        "effectiveDateTime": "2024-10-15T09:50:00-04:00",
+        "valueQuantity": {
+          "value": 1.1,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-13",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-13",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-2"
+        },
+        "effectiveDateTime": "2024-10-15T09:50:00-04:00",
+        "valueQuantity": {
+          "value": 4.3,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-14",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-14",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "effectiveDateTime": "2025-04-08T13:05:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 114,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 70,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-15",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-15",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "effectiveDateTime": "2025-04-08T13:05:00-04:00",
+        "valueQuantity": {
+          "value": 80,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-16",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-16",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "effectiveDateTime": "2025-04-08T13:05:00-04:00",
+        "valueQuantity": {
+          "value": 61.4,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-17",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-17",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "33762-6",
+              "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "NT-proBNP"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "effectiveDateTime": "2025-04-08T13:20:00-04:00",
+        "valueQuantity": {
+          "value": 900,
+          "unit": "pg/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "pg/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 450,
+              "unit": "pg/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "pg/mL"
+            },
+            "text": "<450 pg/mL (age >75 years)"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-18",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-18",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "effectiveDateTime": "2025-04-08T13:20:00-04:00",
+        "valueQuantity": {
+          "value": 1.2,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-19",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-19",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "effectiveDateTime": "2025-04-08T13:20:00-04:00",
+        "valueQuantity": {
+          "value": 4.4,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-20",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-20",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-3"
+        },
+        "effectiveDateTime": "2025-04-08T13:20:00-04:00",
+        "valueQuantity": {
+          "value": 11.8,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 15.5,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "text": "12.0-15.5 g/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-21",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-21",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-4"
+        },
+        "effectiveDateTime": "2026-05-05T11:05:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 112,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 68,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-22",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-22",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-4"
+        },
+        "effectiveDateTime": "2026-05-05T11:05:00-04:00",
+        "valueQuantity": {
+          "value": 84,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-23",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-23",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-4"
+        },
+        "effectiveDateTime": "2026-05-05T11:05:00-04:00",
+        "valueQuantity": {
+          "value": 61.8,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-24",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-24",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:35:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 118,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 72,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-25",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-25",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:35:00-04:00",
+        "valueQuantity": {
+          "value": 82,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-26",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-26",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:35:00-04:00",
+        "valueQuantity": {
+          "value": 62,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-27",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-27",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:35:00-04:00",
+        "valueQuantity": {
+          "value": 24.2,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-28",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-28",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "33762-6",
+              "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "NT-proBNP"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:50:00-04:00",
+        "valueQuantity": {
+          "value": 1400,
+          "unit": "pg/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "pg/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 450,
+              "unit": "pg/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "pg/mL"
+            },
+            "text": "<450 pg/mL (age >75 years)"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-29",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-29",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:50:00-04:00",
+        "valueQuantity": {
+          "value": 1.2,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-30",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-30",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:50:00-04:00",
+        "valueQuantity": {
+          "value": 4.5,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-31",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-31",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-5"
+        },
+        "effectiveDateTime": "2026-06-16T13:50:00-04:00",
+        "valueQuantity": {
+          "value": 11.6,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 15.5,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "text": "12.0-15.5 g/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-32",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-32",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-6"
+        },
+        "effectiveDateTime": "2026-09-22T10:20:00-04:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 124,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 74,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-33",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-33",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-6"
+        },
+        "effectiveDateTime": "2026-09-22T10:20:00-04:00",
+        "valueQuantity": {
+          "value": 86,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-34",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-34",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-6"
+        },
+        "effectiveDateTime": "2026-09-22T10:20:00-04:00",
+        "valueQuantity": {
+          "value": 63.1,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-35",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-35",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "72514-3",
+              "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+            }
+          ],
+          "text": "Pain severity (0-10)"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-6"
+        },
+        "effectiveDateTime": "2026-09-22T10:20:00-04:00",
+        "valueQuantity": {
+          "value": 7,
+          "unit": "{score}",
+          "system": "http://unitsofmeasure.org",
+          "code": "{score}"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-36",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-36",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:05:00-05:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 122,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 76,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-37",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-37",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:05:00-05:00",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-38",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-38",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "59408-5",
+              "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+            }
+          ],
+          "text": "Oxygen saturation (SpO2)"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:05:00-05:00",
+        "valueQuantity": {
+          "value": 95,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-39",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-39",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:05:00-05:00",
+        "valueQuantity": {
+          "value": 64.5,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-40",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-40",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:05:00-05:00",
+        "valueQuantity": {
+          "value": 25.2,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-41",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-41",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "33762-6",
+              "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "NT-proBNP"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:20:00-05:00",
+        "valueQuantity": {
+          "value": 2100,
+          "unit": "pg/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "pg/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 450,
+              "unit": "pg/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "pg/mL"
+            },
+            "text": "<450 pg/mL (age >75 years)"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-42",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-42",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:20:00-05:00",
+        "valueQuantity": {
+          "value": 1.3,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-43",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-43",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:20:00-05:00",
+        "valueQuantity": {
+          "value": 4.8,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/eleanor-whitfield-obs-44",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eleanor-whitfield-obs-44",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "encounter": {
+          "reference": "Encounter/eleanor-whitfield-enc-7"
+        },
+        "effectiveDateTime": "2026-11-24T14:20:00-05:00",
+        "valueQuantity": {
+          "value": 11.2,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 15.5,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "text": "12.0-15.5 g/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/eleanor-whitfield-doc-1",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "eleanor-whitfield-doc-1",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "date": "2026-09-22T11:05:00-04:00",
+        "author": [
+          {
+            "display": "Dr. Marcus Feld"
+          }
+        ],
+        "description": "Orthopedic clinic note - bilateral knee osteoarthritis",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Orthopedic clinic note - bilateral knee osteoarthritis",
+              "data": "T1JUSE9QRURJQyBDTElOSUMgTk9URQpQYXRpZW50OiBFbGVhbm9yIFJvc2UgV2hpdGZpZWxkIHwgRE9COiAxOTQ0LTAxLTMwIHwgTVJOOiBFSC0zMTA5NDYKRGF0ZSBvZiBzZXJ2aWNlOiAyMDI2LTA5LTIyIHwgUHJvdmlkZXI6IERyLiBNYXJjdXMgRmVsZCB8IFJlZmVycmVkIGJ5OiBEci4gU2FtdWVsIEhhcnRsZXkKClNVQkpFQ1RJVkUKODIteWVhci1vbGQgd29tYW4gd2l0aCBiaWxhdGVyYWwga25lZSBvc3Rlb2FydGhyaXRpcywgcmlnaHQgd29yc2UgdGhhbiBsZWZ0LCB3aXRoIHBhaW4gd29yc2VuaW5nIG92ZXIgNiBtb250aHMsIHJhdGVkIDcvMTAgd2l0aCBzdGFpcnMgYW5kIHByb2xvbmdlZCBzdGFuZGluZy4gSGVyIHJpZ2h0IGtuZWUgYnVja2xlZCB3aGVuIHNoZSBmZWxsIGF0IGhvbWUgaW4gTWF5IDIwMjYuIEFjZXRhbWlub3BoZW4gaXMgJ25vdCBzdHJvbmcgZW5vdWdoLicgTWVkaWNhdGlvbiByZWNvbmNpbGlhdGlvbjogcmVwb3J0cyB0YWtpbmcgb3Zlci10aGUtY291bnRlciBpYnVwcm9mZW4gNDAwIG1nICh0d28gMjAwIG1nIHRhYmxldHMpIHVwIHRvIHRocmVlIHRpbWVzIGRhaWx5IGFzIG5lZWRlZCBmb3Iga25lZSBwYWluIGZvciBhYm91dCAzIHdlZWtzLiBPdGhlciBtZWRpY2F0aW9ucyBwZXIgY2hhcnQuCgpPQkpFQ1RJVkUKQlAgMTI0Lzc0LCBIUiA4Ni4gQW50YWxnaWMgZ2FpdCB3aXRoIGEgY2FuZS4gQmlsYXRlcmFsIGNyZXBpdHVzLCBzbWFsbCByaWdodCBrbmVlIGVmZnVzaW9uLCBtZWRpYWwgam9pbnQgbGluZSB0ZW5kZXJuZXNzLiBSYW5nZSBvZiBtb3Rpb24gNS0xMTAgZGVncmVlcyByaWdodCwgMC0xMjAgZGVncmVlcyBsZWZ0LiBMaWdhbWVudHMgc3RhYmxlLiBQcmlvciByYWRpb2dyYXBoczogbWVkaWFsIGpvaW50IHNwYWNlIG5hcnJvd2luZyBhbmQgb3N0ZW9waHl0ZXMsIHdvcnNlIG9uIHRoZSByaWdodC4KCkFTU0VTU01FTlQgQU5EIFBMQU4KMS4gUHJpbWFyeSBvc3Rlb2FydGhyaXRpcyBvZiBib3RoIGtuZWVzOiBkaXNjdXNzZWQgb3B0aW9ucyBpbmNsdWRpbmcgaW50cmEtYXJ0aWN1bGFyIGNvcnRpY29zdGVyb2lkIGluamVjdGlvbiwgd2hpY2ggc2hlIHdpbGwgY29uc2lkZXIuIFJlZmVycmFsIHRvIHBoeXNpY2FsIHRoZXJhcHkgZm9yIHF1YWRyaWNlcHMgc3RyZW5ndGhlbmluZyBhbmQgYmFsYW5jZSB0cmFpbmluZy4gQ29udGludWUgY3VycmVudCBhbmFsZ2VzaWNzIGFzIG5lZWRlZC4KMi4gRmFsbCByaXNrOiBwaHlzaWNhbCB0aGVyYXB5IGFzIGFib3ZlOyBjb250aW51ZSBjYW5lLgpSZXR1cm4gaW4gMyBtb250aHMgb3Igc29vbmVyIGFzIG5lZWRlZC4="
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/eleanor-whitfield-enc-6"
+            }
+          ],
+          "period": {
+            "start": "2026-09-22T10:15:00-04:00"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/eleanor-whitfield-doc-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "eleanor-whitfield-doc-2",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/eleanor-whitfield"
+        },
+        "date": "2026-11-24T15:10:00-05:00",
+        "author": [
+          {
+            "display": "Dr. Ingrid Larsen"
+          }
+        ],
+        "description": "Cardiology progress note - heart failure follow-up",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Cardiology progress note - heart failure follow-up",
+              "data": "Q0FSRElPTE9HWSBQUk9HUkVTUyBOT1RFIC0gSGVhcnQgZmFpbHVyZSBmb2xsb3ctdXAKUGF0aWVudDogRWxlYW5vciBSb3NlIFdoaXRmaWVsZCB8IERPQjogMTk0NC0wMS0zMCB8IE1STjogRUgtMzEwOTQ2CkRhdGUgb2Ygc2VydmljZTogMjAyNi0xMS0yNCB8IFByb3ZpZGVyOiBEci4gSW5ncmlkIExhcnNlbgoKU1VCSkVDVElWRQo4Mi15ZWFyLW9sZCB3b21hbiB3aXRoIEhGckVGIChMVkVGIDM1JSBieSBlY2hvLCAwNC8yMDI1KSwgcGVybWFuZW50IGF0cmlhbCBmaWJyaWxsYXRpb24gb24gYXBpeGFiYW4sIGFuZCBiaWxhdGVyYWwga25lZSBvc3Rlb2FydGhyaXRpcywgc2VlbiBmb3Igc2NoZWR1bGVkIGZvbGxvdy11cC4gUmVwb3J0cyBpbmNyZWFzZWQgYW5rbGUgc3dlbGxpbmcgb3ZlciB0aGUgcGFzdCAzLTQgd2Vla3MsIHdvcnNlIGJ5IGV2ZW5pbmcsIGFuZCBtb3JlIGJyZWF0aGxlc3NuZXNzIHdhbGtpbmcgdG8gaGVyIG1haWxib3g7IHByZXZpb3VzbHkgd2Fsa2VkIHR3byBibG9ja3MuIFNsZWVwcyBvbiB0d28gcGlsbG93cywgdW5jaGFuZ2VkLiBObyBjaGVzdCBwYWluLCBzeW5jb3BlLCBvciBibGVlZGluZy4gU2hlIGhhcyBiZWVuIHRha2luZyBpYnVwcm9mZW4gZm9yIGtuZWUgcGFpbiBtb3N0IGRheXMgc2luY2UgU2VwdGVtYmVyLiBUYWtlcyBhcGl4YWJhbiwgbWV0b3Byb2xvbCBzdWNjaW5hdGUsIHNhY3ViaXRyaWwvdmFsc2FydGFuLCBhbmQgZnVyb3NlbWlkZSBhcyBwcmVzY3JpYmVkLiBFYXRpbmcgY2FubmVkIHNvdXBzIG1vcmUgb2Z0ZW4uCgpPQkpFQ1RJVkUKQlAgMTIyLzc2LCBIUiA4OCBpcnJlZ3VsYXJseSBpcnJlZ3VsYXIsIFNwTzIgOTUlIG9uIHJvb20gYWlyLiBXZWlnaHQgNjQuNSBrZyAoNjIuMCBrZyBpbiBKdW5lKS4gSlZQIGFib3V0IDkgY20uIEJpYmFzaWxhciBjcmFja2xlcy4gMisgcGl0dGluZyBlZGVtYSB0byBtaWQtc2hpbiBiaWxhdGVyYWxseS4KTGFicyB0b2RheTogTlQtcHJvQk5QIDIxMDAgcGcvbUwgKDE0MDAgaW4gSnVuZSwgOTAwIGluIDA0LzIwMjUpLiBDcmVhdGluaW5lIDEuMyBtZy9kTCAoMS4yIGluIEp1bmUpLiBQb3Rhc3NpdW0gNC44IG1tb2wvTC4gSGVtb2dsb2JpbiAxMS4yIGcvZEwgKDExLjYgaW4gSnVuZSkuCgpBU1NFU1NNRU5UIEFORCBQTEFOCjEuIEhGckVGIHdpdGggdm9sdW1lIG92ZXJsb2FkLCBOWUhBIGNsYXNzIElJLUlJSTogY29udGludWUgZnVyb3NlbWlkZSA0MCBtZyBkYWlseTsgdGFrZSBhbiBleHRyYSA0MCBtZyBvbiBtb3JuaW5ncyB3aGVuIHdlaWdodCBpcyB1cCBtb3JlIHRoYW4gMSBrZy4gMiBnIHNvZGl1bSBkaWV0LCBkYWlseSB3ZWlnaHRzLiBSZXBlYXQgQk1QIGFuZCBOVC1wcm9CTlAgaW4gMiB3ZWVrcy4KMi4gUGVybWFuZW50IGF0cmlhbCBmaWJyaWxsYXRpb246IHJhdGUgYWNjZXB0YWJsZS4gQ29udGludWUgbWV0b3Byb2xvbCBzdWNjaW5hdGUgNTAgbWcgZGFpbHkgYW5kIGFwaXhhYmFuIDUgbWcgdHdpY2UgZGFpbHkuCjMuIE1pbGQgYW5lbWlhLCBzbG93bHkgZGVjbGluaW5nOiBubyBvdmVydCBibGVlZGluZy4gV2lsbCBhc2sgUENQIHRvIGNoZWNrIENCQyBhbmQgaXJvbiBzdHVkaWVzLgo0LiBLbmVlIG9zdGVvYXJ0aHJpdGlzOiBwZXIgb3J0aG9wZWRpY3MgYW5kIFBDUC4KUmV0dXJuIGluIDQgd2Vla3MsIHNvb25lciBpZiB3ZWlnaHQgb3IgYnJlYXRoaW5nIHdvcnNlbnMu"
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/eleanor-whitfield-enc-7"
+            }
+          ],
+          "period": {
+            "start": "2026-11-24T14:00:00-05:00"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3885 @@
+{
+  "resourceType": "Bundle",
+  "id": "maria-santos-bundle",
+  "meta": {
+    "tag": [
+      {
+        "system": "https://example-health.test/tags",
+        "code": "synthetic",
+        "display": "Synthetic test data"
+      }
+    ]
+  },
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example-health.test/fhir/Patient/maria-santos",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "maria-santos",
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "text": "MRN"
+            },
+            "system": "https://example-health.test/mrn",
+            "value": "EH-104382"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Santos",
+            "given": [
+              "Maria",
+              "Elena"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1959-04-22",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "555-0142",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "maria.santos@example.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2817 W Palo Verde Dr"
+            ],
+            "city": "Phoenix",
+            "state": "AZ",
+            "postalCode": "85017",
+            "country": "US"
+          }
+        ],
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "es-US"
+                }
+              ],
+              "text": "Spanish"
+            },
+            "preferred": true
+          }
+        ],
+        "generalPractitioner": [
+          {
+            "display": "Dr. Alicia Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/maria-santos-enc-1",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "maria-santos-enc-1",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Annual preventive visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Alicia Moreno"
+            }
+          }
+        ],
+        "period": {
+          "start": "2023-03-14T09:00:00-07:00",
+          "end": "2023-03-14T09:40:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Annual preventive visit; diabetes and hypertension review"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Desert View Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/maria-santos-enc-2",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "maria-santos-enc-2",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Chronic disease follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Alicia Moreno"
+            }
+          }
+        ],
+        "period": {
+          "start": "2024-02-13T08:30:00-07:00",
+          "end": "2024-02-13T09:00:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Type 2 diabetes, hypertension, and hyperlipidemia follow-up"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Desert View Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/maria-santos-enc-3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "maria-santos-enc-3",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Chronic disease follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Alicia Moreno"
+            }
+          }
+        ],
+        "period": {
+          "start": "2025-05-06T08:45:00-07:00",
+          "end": "2025-05-06T09:15:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Type 2 diabetes and hypertension follow-up"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Desert View Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/maria-santos-enc-4",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "maria-santos-enc-4",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Follow-up visit"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Alicia Moreno"
+            }
+          }
+        ],
+        "period": {
+          "start": "2025-10-14T10:00:00-07:00",
+          "end": "2025-10-14T10:30:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Repeat kidney function testing; influenza vaccination"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Desert View Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/maria-santos-enc-5",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "maria-santos-enc-5",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Chronic disease follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Alicia Moreno"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-06-09T08:30:00-07:00",
+          "end": "2026-06-09T09:10:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Type 2 diabetes above goal; declining kidney function"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Desert View Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Encounter/maria-santos-enc-6",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "maria-santos-enc-6",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Chronic disease follow-up"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Alicia Moreno"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-11-18T09:30:00-07:00",
+          "end": "2026-11-18T10:10:00-07:00"
+        },
+        "reasonCode": [
+          {
+            "text": "Type 2 diabetes, hypertension, and CKD follow-up"
+          }
+        ],
+        "serviceProvider": {
+          "display": "Example Health Desert View Primary Care"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/maria-santos-cond-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "maria-santos-cond-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "44054006",
+              "display": "Diabetes mellitus type 2"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.22",
+              "display": "Type 2 diabetes mellitus with diabetic chronic kidney disease"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "onsetDateTime": "2012-08-15",
+        "recordedDate": "2012-08-15",
+        "note": [
+          {
+            "text": "Diagnosed 2012. On metformin; empagliflozin added 06/2026."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/maria-santos-cond-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "maria-santos-cond-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "59621000",
+              "display": "Essential hypertension"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I10",
+              "display": "Essential (primary) hypertension"
+            }
+          ],
+          "text": "Essential hypertension"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "onsetDateTime": "2015-03-10",
+        "recordedDate": "2015-03-10"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/maria-santos-cond-3",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "maria-santos-cond-3",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "700378005",
+              "display": "Chronic kidney disease stage 3A"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "N18.31",
+              "display": "Chronic kidney disease, stage 3a"
+            }
+          ],
+          "text": "Chronic kidney disease stage 3a"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "onsetDateTime": "2025-05-06",
+        "recordedDate": "2025-10-14T10:30:00-07:00",
+        "note": [
+          {
+            "text": "eGFR below 60 on testing more than 3 months apart (55 in 05/2025, 53 in 10/2025) with moderately increased albuminuria (urine ACR 34-38 mg/g)."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Condition/maria-santos-cond-4",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "maria-santos-cond-4",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "55822004",
+              "display": "Hyperlipidemia"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E78.5",
+              "display": "Hyperlipidemia, unspecified"
+            }
+          ],
+          "text": "Hyperlipidemia"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "onsetDateTime": "2016-09-20",
+        "recordedDate": "2016-09-20"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/AllergyIntolerance/maria-santos-alg-1",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "maria-santos-alg-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "type": "allergy",
+        "category": [
+          "medication"
+        ],
+        "criticality": "high",
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "373270004",
+              "display": "Penicillin -class of antibiotic-"
+            }
+          ],
+          "text": "Penicillin"
+        },
+        "patient": {
+          "reference": "Patient/maria-santos"
+        },
+        "recordedDate": "2012-08-15",
+        "reaction": [
+          {
+            "manifestation": [
+              {
+                "text": "Hives (urticaria)"
+              }
+            ],
+            "severity": "moderate"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/maria-santos-med-1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "maria-santos-med-1",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "861004",
+              "display": "metformin hydrochloride 1000 MG Oral Tablet"
+            }
+          ],
+          "text": "Metformin 1000 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "authoredOn": "2024-02-13T08:55:00-07:00",
+        "requester": {
+          "display": "Dr. Alicia Moreno"
+        },
+        "reasonCode": [
+          {
+            "text": "Type 2 diabetes mellitus"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (1000 mg) by mouth twice daily with meals"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/maria-santos-med-2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "maria-santos-med-2",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "314077",
+              "display": "lisinopril 20 MG Oral Tablet"
+            }
+          ],
+          "text": "Lisinopril 20 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "authoredOn": "2024-02-13T08:55:00-07:00",
+        "requester": {
+          "display": "Dr. Alicia Moreno"
+        },
+        "reasonCode": [
+          {
+            "text": "Essential hypertension; albuminuria"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (20 mg) by mouth once daily"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/maria-santos-med-3",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "maria-santos-med-3",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "617311",
+              "display": "atorvastatin 40 MG Oral Tablet"
+            }
+          ],
+          "text": "Atorvastatin 40 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "authoredOn": "2024-02-13T08:55:00-07:00",
+        "requester": {
+          "display": "Dr. Alicia Moreno"
+        },
+        "reasonCode": [
+          {
+            "text": "Hyperlipidemia"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (40 mg) by mouth once daily at bedtime"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/MedicationRequest/maria-santos-med-4",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "maria-santos-med-4",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1545658",
+              "display": "empagliflozin 10 MG Oral Tablet"
+            }
+          ],
+          "text": "Empagliflozin 10 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "authoredOn": "2026-06-09T09:05:00-07:00",
+        "requester": {
+          "display": "Dr. Alicia Moreno"
+        },
+        "reasonCode": [
+          {
+            "text": "Type 2 diabetes mellitus with chronic kidney disease"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet (10 mg) by mouth once daily in the morning"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/maria-santos-imm-1",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "maria-santos-imm-1",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "187",
+              "display": "Zoster vaccine recombinant"
+            }
+          ],
+          "text": "Shingrix (zoster vaccine recombinant), dose 1"
+        },
+        "patient": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-1"
+        },
+        "occurrenceDateTime": "2023-03-14T09:35:00-07:00",
+        "primarySource": true,
+        "lotNumber": "SHX23A41",
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 1,
+            "seriesDosesPositiveInt": 2
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/maria-santos-imm-2",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "maria-santos-imm-2",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "187",
+              "display": "Zoster vaccine recombinant"
+            }
+          ],
+          "text": "Shingrix (zoster vaccine recombinant), dose 2"
+        },
+        "patient": {
+          "reference": "Patient/maria-santos"
+        },
+        "occurrenceDateTime": "2023-06-20T10:15:00-07:00",
+        "primarySource": true,
+        "lotNumber": "SHX23C07",
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 2,
+            "seriesDosesPositiveInt": 2
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/maria-santos-imm-3",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "maria-santos-imm-3",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "216",
+              "display": "Pneumococcal conjugate vaccine, 20-valent (PCV20)"
+            }
+          ],
+          "text": "Pneumococcal conjugate vaccine (PCV20)"
+        },
+        "patient": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "occurrenceDateTime": "2024-02-13T08:58:00-07:00",
+        "primarySource": true,
+        "lotNumber": "PCV24B12"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Immunization/maria-santos-imm-4",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "maria-santos-imm-4",
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/cvx",
+              "code": "168",
+              "display": "Influenza, trivalent, adjuvanted"
+            }
+          ],
+          "text": "Influenza vaccine, adjuvanted (2025-2026 season)"
+        },
+        "patient": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "occurrenceDateTime": "2025-10-14T10:25:00-07:00",
+        "primarySource": true,
+        "lotNumber": "FLA2509K"
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T09:05:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 136,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 82,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-2",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 76,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-3",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "Body height"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 163,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-4",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-4",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 81.8,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-5",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-1"
+        },
+        "effectiveDateTime": "2023-03-14T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 30.8,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-6",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-6",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:35:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 138,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 86,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-7",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-7",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:35:00-07:00",
+        "valueQuantity": {
+          "value": 78,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-8",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-8",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:35:00-07:00",
+        "valueQuantity": {
+          "value": 82,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-9",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-9",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:35:00-07:00",
+        "valueQuantity": {
+          "value": 30.9,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-10",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-10",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T08:50:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 142,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 86,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-11",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-11",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 80,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-12",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-12",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 82.7,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-13",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-13",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "effectiveDateTime": "2025-10-14T10:05:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 140,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 88,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-14",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-14",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "effectiveDateTime": "2025-10-14T10:05:00-07:00",
+        "valueQuantity": {
+          "value": 76,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-15",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-15",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "effectiveDateTime": "2025-10-14T10:05:00-07:00",
+        "valueQuantity": {
+          "value": 83.2,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-16",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-16",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:35:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 144,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 88,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-17",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-17",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:35:00-07:00",
+        "valueQuantity": {
+          "value": 78,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-18",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-18",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:35:00-07:00",
+        "valueQuantity": {
+          "value": 83.9,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-19",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-19",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:35:00-07:00",
+        "valueQuantity": {
+          "value": 31.6,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-20",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-20",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blood pressure"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:35:00-07:00",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ],
+              "text": "Systolic"
+            },
+            "valueQuantity": {
+              "value": 146,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ],
+              "text": "Diastolic"
+            },
+            "valueQuantity": {
+              "value": 90,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-21",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-21",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:35:00-07:00",
+        "valueQuantity": {
+          "value": 80,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-22",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-22",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Body weight"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:35:00-07:00",
+        "valueQuantity": {
+          "value": 84.1,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-23",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-23",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index (BMI)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:35:00-07:00",
+        "valueQuantity": {
+          "value": 31.7,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-24",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-24",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 7.1,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "high": {
+              "value": 5.6,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "text": "4.0-5.6 %"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-25",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-25",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "98979-8",
+              "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+            }
+          ],
+          "text": "eGFR (CKD-EPI 2021)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 62,
+          "unit": "mL/min/1.73m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL/min/{1.73_m2}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 60,
+              "unit": "mL/min/1.73m2",
+              "system": "http://unitsofmeasure.org",
+              "code": "mL/min/{1.73_m2}"
+            },
+            "text": ">=60 mL/min/1.73m2"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-26",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-26",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 1.01,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-27",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-27",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9318-7",
+              "display": "Albumin/Creatinine [Mass Ratio] in Urine"
+            }
+          ],
+          "text": "Urine albumin/creatinine ratio"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 25,
+          "unit": "mg/g",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/g"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 29,
+              "unit": "mg/g",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/g"
+            },
+            "text": "<30 mg/g"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-28",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-28",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "13457-7",
+              "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+            }
+          ],
+          "text": "LDL cholesterol"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 110,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 99,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "<100 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-29",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-29",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-2"
+        },
+        "effectiveDateTime": "2024-02-13T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 4.6,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-30",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-30",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 7.6,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "high": {
+              "value": 5.6,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "text": "4.0-5.6 %"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-31",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-31",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "98979-8",
+              "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+            }
+          ],
+          "text": "eGFR (CKD-EPI 2021)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 55,
+          "unit": "mL/min/1.73m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL/min/{1.73_m2}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 60,
+              "unit": "mL/min/1.73m2",
+              "system": "http://unitsofmeasure.org",
+              "code": "mL/min/{1.73_m2}"
+            },
+            "text": ">=60 mL/min/1.73m2"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-32",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-32",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 1.11,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-33",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-33",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9318-7",
+              "display": "Albumin/Creatinine [Mass Ratio] in Urine"
+            }
+          ],
+          "text": "Urine albumin/creatinine ratio"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 34,
+          "unit": "mg/g",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/g"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 29,
+              "unit": "mg/g",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/g"
+            },
+            "text": "<30 mg/g"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-34",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-34",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "13457-7",
+              "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+            }
+          ],
+          "text": "LDL cholesterol"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 101,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 99,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "<100 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-35",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-35",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-3"
+        },
+        "effectiveDateTime": "2025-05-06T09:05:00-07:00",
+        "valueQuantity": {
+          "value": 4.8,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-36",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-36",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "98979-8",
+              "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+            }
+          ],
+          "text": "eGFR (CKD-EPI 2021)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "effectiveDateTime": "2025-10-14T10:20:00-07:00",
+        "valueQuantity": {
+          "value": 53,
+          "unit": "mL/min/1.73m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL/min/{1.73_m2}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 60,
+              "unit": "mL/min/1.73m2",
+              "system": "http://unitsofmeasure.org",
+              "code": "mL/min/{1.73_m2}"
+            },
+            "text": ">=60 mL/min/1.73m2"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-37",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-37",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "effectiveDateTime": "2025-10-14T10:20:00-07:00",
+        "valueQuantity": {
+          "value": 1.14,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-38",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-38",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9318-7",
+              "display": "Albumin/Creatinine [Mass Ratio] in Urine"
+            }
+          ],
+          "text": "Urine albumin/creatinine ratio"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-4"
+        },
+        "effectiveDateTime": "2025-10-14T10:20:00-07:00",
+        "valueQuantity": {
+          "value": 38,
+          "unit": "mg/g",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/g"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 29,
+              "unit": "mg/g",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/g"
+            },
+            "text": "<30 mg/g"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-39",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-39",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 7.9,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "high": {
+              "value": 5.6,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "text": "4.0-5.6 %"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-40",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-40",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "98979-8",
+              "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+            }
+          ],
+          "text": "eGFR (CKD-EPI 2021)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 48,
+          "unit": "mL/min/1.73m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL/min/{1.73_m2}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 60,
+              "unit": "mL/min/1.73m2",
+              "system": "http://unitsofmeasure.org",
+              "code": "mL/min/{1.73_m2}"
+            },
+            "text": ">=60 mL/min/1.73m2"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-41",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-41",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 1.23,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-42",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-42",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9318-7",
+              "display": "Albumin/Creatinine [Mass Ratio] in Urine"
+            }
+          ],
+          "text": "Urine albumin/creatinine ratio"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 41,
+          "unit": "mg/g",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/g"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 29,
+              "unit": "mg/g",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/g"
+            },
+            "text": "<30 mg/g"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-43",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-43",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-5"
+        },
+        "effectiveDateTime": "2026-06-09T08:50:00-07:00",
+        "valueQuantity": {
+          "value": 4.9,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-44",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-44",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:50:00-07:00",
+        "valueQuantity": {
+          "value": 8.2,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "high": {
+              "value": 5.6,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            },
+            "text": "4.0-5.6 %"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-45",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-45",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "98979-8",
+              "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+            }
+          ],
+          "text": "eGFR (CKD-EPI 2021)"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:50:00-07:00",
+        "valueQuantity": {
+          "value": 43,
+          "unit": "mL/min/1.73m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL/min/{1.73_m2}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 60,
+              "unit": "mL/min/1.73m2",
+              "system": "http://unitsofmeasure.org",
+              "code": "mL/min/{1.73_m2}"
+            },
+            "text": ">=60 mL/min/1.73m2"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-46",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-46",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:50:00-07:00",
+        "valueQuantity": {
+          "value": 1.35,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.57,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "0.57-1.00 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-47",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-47",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9318-7",
+              "display": "Albumin/Creatinine [Mass Ratio] in Urine"
+            }
+          ],
+          "text": "Urine albumin/creatinine ratio"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:50:00-07:00",
+        "valueQuantity": {
+          "value": 48,
+          "unit": "mg/g",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/g"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 29,
+              "unit": "mg/g",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/g"
+            },
+            "text": "<30 mg/g"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-48",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-48",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "13457-7",
+              "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+            }
+          ],
+          "text": "LDL cholesterol"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:50:00-07:00",
+        "valueQuantity": {
+          "value": 92,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 99,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "text": "<100 mg/dL"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/Observation/maria-santos-obs-49",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "maria-santos-obs-49",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "encounter": {
+          "reference": "Encounter/maria-santos-enc-6"
+        },
+        "effectiveDateTime": "2026-11-18T09:50:00-07:00",
+        "valueQuantity": {
+          "value": 5.1,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.1,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "text": "3.5-5.1 mmol/L"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/maria-santos-doc-1",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "maria-santos-doc-1",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "date": "2026-06-09T09:45:00-07:00",
+        "author": [
+          {
+            "display": "Dr. Alicia Moreno"
+          }
+        ],
+        "description": "Progress note - chronic disease follow-up (empagliflozin started)",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Progress note - chronic disease follow-up (empagliflozin started)",
+              "data": "UFJPR1JFU1MgTk9URSAtIENocm9uaWMgZGlzZWFzZSBmb2xsb3ctdXAKUGF0aWVudDogTWFyaWEgRWxlbmEgU2FudG9zIHwgRE9COiAxOTU5LTA0LTIyIHwgTVJOOiBFSC0xMDQzODIKRGF0ZSBvZiBzZXJ2aWNlOiAyMDI2LTA2LTA5IHwgUHJvdmlkZXI6IERyLiBBbGljaWEgTW9yZW5vClZpc2l0IGNvbmR1Y3RlZCBpbiBTcGFuaXNoIHdpdGggYSBjZXJ0aWZpZWQgbWVkaWNhbCBpbnRlcnByZXRlci4KClNVQkpFQ1RJVkUKNjcteWVhci1vbGQgd29tYW4gd2l0aCB0eXBlIDIgZGlhYmV0ZXMgKHNpbmNlIDIwMTIpLCBoeXBlcnRlbnNpb24sIGh5cGVybGlwaWRlbWlhLCBhbmQgQ0tEIHN0YWdlIDNhIHJldHVybnMgZm9yIHJvdXRpbmUgZm9sbG93LXVwLiBSZXBvcnRzIHRha2luZyBtZXRmb3JtaW4gMTAwMCBtZyB0d2ljZSBkYWlseSwgbGlzaW5vcHJpbCAyMCBtZyBkYWlseSwgYW5kIGF0b3J2YXN0YXRpbiA0MCBtZyBkYWlseSB3aXRob3V0IG1pc3NlZCBkb3Nlcy4gSG9tZSBmYXN0aW5nIGdsdWNvc2UgMTQwLTE3MCBtZy9kTC4gTm8gaHlwb2dseWNlbWlhLCBjaGVzdCBwYWluLCBkeXNwbmVhLCBvciBzd2VsbGluZy4gV2Fsa2luZyBsZXNzIGJlY2F1c2Ugb2YgdGhlIGhlYXQuCgpPQkpFQ1RJVkUKQlAgMTQ0Lzg4LCBIUiA3OCwgd2VpZ2h0IDgzLjkga2csIEJNSSAzMS42LiBObyBlZGVtYS4gTW9ub2ZpbGFtZW50IHNlbnNhdGlvbiBpbnRhY3QgYmlsYXRlcmFsbHkuCkxhYnMgdG9kYXk6IEhiQTFjIDcuOSUgKDcuNiUgaW4gMDUvMjAyNSkuIGVHRlIgNDggbUwvbWluLzEuNzNtMiAoNTMgaW4gMTAvMjAyNSwgNTUgaW4gMDUvMjAyNSkuIENyZWF0aW5pbmUgMS4yMyBtZy9kTC4gVXJpbmUgYWxidW1pbi9jcmVhdGluaW5lIHJhdGlvIDQxIG1nL2cuIFBvdGFzc2l1bSA0LjkgbW1vbC9MLgoKQVNTRVNTTUVOVCBBTkQgUExBTgoxLiBUeXBlIDIgZGlhYmV0ZXMsIGFib3ZlIGdvYWwsIHdpdGggQ0tEIGFuZCBhbGJ1bWludXJpYTogc3RhcnQgZW1wYWdsaWZsb3ppbiAxMCBtZyBkYWlseSBmb3IgZ2x5Y2VtaWMsIGtpZG5leSwgYW5kIGNhcmRpb3Zhc2N1bGFyIGJlbmVmaXQuIENvdW5zZWxlZCBvbiBoeWRyYXRpb24sIGdlbml0YWwgaHlnaWVuZSwgYW5kIGhvbGRpbmcgaXQgZHVyaW5nIGFjdXRlIGlsbG5lc3MuIENvbnRpbnVlIG1ldGZvcm1pbiAxMDAwIG1nIHR3aWNlIGRhaWx5LgoyLiBDS0Qgc3RhZ2UgM2Egd2l0aCBhbGJ1bWludXJpYSwgZUdGUiBkZWNsaW5pbmc6IGNvbnRpbnVlIGxpc2lub3ByaWwuIEF2b2lkIE5TQUlEcy4gUmVwZWF0IHJlbmFsIHBhbmVsIGFuZCB1cmluZSBBQ1IgaW4gNSBtb250aHMuCjMuIEh5cGVydGVuc2lvbiBhYm92ZSBnb2FsIG9mIDwxMzAvODA6IHJlaW5mb3JjZWQgbG93LXNvZGl1bSBkaWV0IGFuZCBob21lIEJQIGxvZzsgcmVhc3Nlc3MgbmV4dCB2aXNpdC4KNC4gSHlwZXJsaXBpZGVtaWE6IGNvbnRpbnVlIGF0b3J2YXN0YXRpbiA0MCBtZy4KUmV0dXJuIGluIDUgbW9udGhzLg=="
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/maria-santos-enc-5"
+            }
+          ],
+          "period": {
+            "start": "2026-06-09T08:30:00-07:00"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example-health.test/fhir/DocumentReference/maria-santos-doc-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "maria-santos-doc-2",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/maria-santos"
+        },
+        "date": "2026-11-18T10:40:00-07:00",
+        "author": [
+          {
+            "display": "Dr. Alicia Moreno"
+          }
+        ],
+        "description": "Progress note - chronic disease follow-up",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Progress note - chronic disease follow-up",
+              "data": "UFJPR1JFU1MgTk9URSAtIENocm9uaWMgZGlzZWFzZSBmb2xsb3ctdXAKUGF0aWVudDogTWFyaWEgRWxlbmEgU2FudG9zIHwgRE9COiAxOTU5LTA0LTIyIHwgTVJOOiBFSC0xMDQzODIKRGF0ZSBvZiBzZXJ2aWNlOiAyMDI2LTExLTE4IHwgUHJvdmlkZXI6IERyLiBBbGljaWEgTW9yZW5vClZpc2l0IGNvbmR1Y3RlZCBpbiBTcGFuaXNoIHdpdGggYSBjZXJ0aWZpZWQgbWVkaWNhbCBpbnRlcnByZXRlci4KClNVQkpFQ1RJVkUKNjcteWVhci1vbGQgd29tYW4gd2l0aCB0eXBlIDIgZGlhYmV0ZXMsIGh5cGVydGVuc2lvbiwgaHlwZXJsaXBpZGVtaWEsIGFuZCBDS0Qgc3RhZ2UgM2EsIGhlcmUgZm9yIDUtbW9udGggZm9sbG93LXVwLiBTdGFydGVkIGVtcGFnbGlmbG96aW4gMTAgbWcgaW4gSnVuZSBhbmQgdG9sZXJhdGVzIGl0IHdlbGw7IG5vIGdlbml0YWwgaW5mZWN0aW9ucyBvciBkaXp6aW5lc3MuIFRha2VzIG1ldGZvcm1pbiAxMDAwIG1nIHR3aWNlIGRhaWx5LCBsaXNpbm9wcmlsIDIwIG1nLCBhbmQgYXRvcnZhc3RhdGluIDQwIG1nIGFzIHByZXNjcmliZWQuIEhvbWUgZmFzdGluZyBnbHVjb3NlIG1vc3RseSAxNTAtMTgwIG1nL2RMLiBBZG1pdHMgbW9yZSBzbmFja2luZyBhbmQgbGVzcyB3YWxraW5nIHNpbmNlIHRoZSBzdW1tZXIuIERlbmllcyBwb2x5dXJpYSwgY2hlc3QgcGFpbiwgZHlzcG5lYSwgb3IgZm9vdCBzb3Jlcy4KCk9CSkVDVElWRQpCUCAxNDYvOTAsIEhSIDgwLCB3ZWlnaHQgODQuMSBrZyAoODMuOSBrZyBpbiBKdW5lKSwgQk1JIDMxLjcuIE5vIGVkZW1hLiBNb25vZmlsYW1lbnQgaW50YWN0LgpQb2ludC1vZi1jYXJlIEhiQTFjIDguMiUgKDcuOSUgaW4gSnVuZSkuCgpBU1NFU1NNRU5UIEFORCBQTEFOCjEuIFR5cGUgMiBkaWFiZXRlcywgd29yc2VuaW5nIGNvbnRyb2wgZGVzcGl0ZSBTR0xUMiBpbmhpYml0b3I6IGRpc2N1c3NlZCBhZGRpbmcgYSBHTFAtMSByZWNlcHRvciBhZ29uaXN0OyBzaGUgcHJlZmVycyB0byB0cnkgZGlldCBhbmQgd2Fsa2luZyBjaGFuZ2VzIGZpcnN0LiBDb250aW51ZSBtZXRmb3JtaW4gMTAwMCBtZyB0d2ljZSBkYWlseSBhbmQgZW1wYWdsaWZsb3ppbiAxMCBtZyBkYWlseS4KMi4gQ0tEIHN0YWdlIDNhIHdpdGggYWxidW1pbnVyaWE6IGJhc2ljIG1ldGFib2xpYyBwYW5lbCBhbmQgdXJpbmUgYWxidW1pbi9jcmVhdGluaW5lIHJhdGlvIGRyYXduIHRvZGF5LCByZXN1bHRzIHBlbmRpbmcgYXQgdGltZSBvZiBub3RlLiBDb250aW51ZSBsaXNpbm9wcmlsIGFuZCBlbXBhZ2xpZmxvemluLgozLiBIeXBlcnRlbnNpb24gYWJvdmUgZ29hbDogY29udGludWUgbGlzaW5vcHJpbCAyMCBtZzsgY29uc2lkZXIgYWRkaW5nIGFtbG9kaXBpbmUgaWYgc3RpbGwgYWJvdmUgZ29hbCBhdCBuZXh0IHZpc2l0Lgo0LiBIeXBlcmxpcGlkZW1pYTogbGlwaWQgcGFuZWwgZHJhd24gdG9kYXkuIENvbnRpbnVlIGF0b3J2YXN0YXRpbiA0MCBtZy4KUmV0dXJuIGluIDMgbW9udGhzLg=="
+            }
+          }
+        ],
+        "context": {
+          "encounter": [
+            {
+              "reference": "Encounter/maria-santos-enc-6"
+            }
+          ],
+          "period": {
+            "start": "2026-11-18T09:30:00-07:00"
+          }
+        }
+      }
+    }
+  ]
+}
