@@ -111,25 +111,43 @@ also have found at least one kind of data the app doesn't show yet. Hint: look a
 
 **Goal:** change how the in-product assistant answers, without writing code yourself.
 
-Clinicians are busy. Leadership wants every answer to start with a one-line **Bottom line**, and to
-end with **Suggested next steps** when there's something to act on.
+Clinicians told us they won't act on an AI answer they can't verify. Product wants every answer to
+**show its work**:
 
-1. Ask Copilot:
+- Every fact from the chart gets a short source tag, such as `[Lab · 2026-11-18]` or
+  `[Medication list]`, so a clinician can find it in seconds.
+- When the chart is missing something that matters to the question, the answer ends with a short
+  **Data gaps** list that says what's missing, instead of quietly guessing.
+
+1. **Before:** open **Eleanor Rose Whitfield**, click **New conversation**, and ask:
+   _"Is she up to date on her flu shot, and what's driving her recent weight gain?"_ Save the answer
+   (copy it into a note).
+2. Ask Copilot:
 
    ```text
-   Update the chart assistant's system prompt so every answer starts with a single bolded
-   "Bottom line:" sentence, and ends with a short "Suggested next steps" list when there is something
-   a clinician should act on. Keep all existing safety rules. Then run the tests.
+   Update the chart assistant's system prompt so every answer shows its work:
+   - Tag each fact from the chart with a short source in brackets, for example [Lab · 2026-11-18],
+     [Vitals · 2026-11-24], [Medication list], or [Progress note · 2026-11-24].
+   - When information relevant to the question isn't in the chart, end with a short "Data gaps" list
+     saying what is missing. Don't add the list when nothing relevant is missing.
+   Keep all existing safety rules. Then run the tests.
    ```
 
-2. Review the change with `/diff`. Only `src/server/ai/systemPrompt.ts` should change. Why?
-3. The dev server restarts on its own. In the browser, click **New conversation** and ask the same
-   question about Eleanor as before. Compare the answers.
+3. Review the change with `/diff`. Only `src/server/ai/systemPrompt.ts` should change. Why?
+4. **After:** the dev server restarts on its own. Click **New conversation** and ask the same question.
+   Compare the two answers side by side.
+   - Pick two source tags and check them against the chart. Are they right?
+   - What's in **Data gaps**? (Hint: the assistant can't see vaccine records yet. You'll fix that in
+     Exercise 4.)
+5. Ask something the chart fully answers, such as _"What are her active medications?"_ There should
+   be no Data gaps list. If there is, tell Copilot and have it tighten the prompt.
 
-**Done when** answers follow the new format and `npm test` still passes.
+**Done when** answers include accurate source tags, Data gaps appear only when something relevant is
+missing, and `npm test` still passes.
 
-> 💡 **PM lens:** You just changed product behavior with a few sentences of English. How would you test
-> that this didn't make answers worse? What could an "eval" for this feature look like?
+> 💡 **PM lens:** You just changed product behavior with a few sentences of English. Did it make the
+> answers more trustworthy, or just longer? How would you measure that across many questions? What
+> could an "eval" for this feature look like?
 
 ---
 
@@ -176,7 +194,8 @@ The assistant still can't see immunizations, even though the UI now can.
 
 1. **Before:** in the app, start a new conversation with Eleanor and ask _"Is she up to date on her flu
    shot?"_ Note the answer. The assistant has no vaccine data, so it can only say it doesn't know or
-   guess from hints in visit notes.
+   guess from hints in visit notes. If you did Exercise 2, vaccine records should show up under
+   **Data gaps**.
 2. Run `/skills` in Copilot. Find **add-assistant-tool**, a recipe the team wrote so agents add AI tools
    the safe, consistent way. Then ask:
 
