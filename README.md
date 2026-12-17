@@ -26,6 +26,9 @@ If `node --version` isn't found or reports a version below 22.12, download the L
 "Help me install Node.js LTS and verify that `node` and `npm` work." After installing Node.js, open a
 fresh terminal and run `node --version` and `npm --version` before continuing.
 
+Package installs use `https://packagefeedproxy.microsoft.io/npm/` as their only npm registry.
+Setup and CI need access to that proxy.
+
 ```bash
 npm run setup   # installs dependencies, installs the Copilot CLI if needed, and helps you sign in
 npm run dev     # starts the app at http://localhost:3000
@@ -34,8 +37,8 @@ npm run dev     # starts the app at http://localhost:3000
 `npm run setup` runs the **doctor** (`npm run doctor`), which:
 
 1. checks your Node.js version,
-2. installs the [GitHub Copilot CLI](https://docs.github.com/copilot/how-tos/copilot-cli) with
-   `npm install -g @github/copilot` if it isn't installed yet, and
+2. installs the [GitHub Copilot CLI](https://docs.github.com/copilot/how-tos/copilot-cli) from the
+   same npm registry if it isn't installed yet, and
 3. checks that you're signed in to Copilot. If you're not, it offers to run `copilot login`.
 
 If Copilot isn't available, the app still runs in **demo mode**, which uses simple keyword rules

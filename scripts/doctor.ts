@@ -15,7 +15,14 @@ import { createInterface } from "node:readline/promises";
 import { createCopilotClient } from "../src/server/ai/copilotClient";
 
 const MIN_NODE = [22, 12] as const;
-const INSTALL_COMMAND = ["npm", "install", "-g", "@github/copilot"] as const;
+// Global installs ignore the project's .npmrc.
+const INSTALL_COMMAND = [
+  "npm",
+  "install",
+  "-g",
+  "--registry=https://packagefeedproxy.microsoft.io/npm/",
+  "@github/copilot",
+] as const;
 
 const args = new Set(process.argv.slice(2));
 const assumeYes = args.has("--yes") || args.has("-y");
