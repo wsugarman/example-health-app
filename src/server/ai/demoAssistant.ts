@@ -4,12 +4,13 @@ import type {
   ConditionItem,
   EncounterItem,
   MedicationItem,
+  MedicationSafety,
   NoteItem,
   ObservationSeries,
 } from "../../shared/types";
 import type { PatientRecord } from "../fhir/patientRecord";
 import type { ChatAssistant, ChatEventSink, ChatTurn } from "./assistant";
-import { findChartTool, type ChartToolContext } from "./chartTools";
+import { findChartTool, type ChartToolContext, type ImmunizationHistory } from "./chartTools";
 
 export interface DemoAssistantOptions {
   /** Why demo mode is active; shown in the UI. */
@@ -27,6 +28,17 @@ interface Intent {
 }
 
 const INTENTS: Intent[] = [
+  {
+    pattern:
+      /\b(alerts?|interactions?|medication safety|drug safety|bleeding risk|safety concerns?)\b/i,
+    tool: "list_medication_safety_alerts",
+    render: (data) => renderMedicationSafety(data as MedicationSafety),
+  },
+  {
+    pattern: /\b(immuniz\w*|immunis\w*|vaccin\w*|shots?|boosters?|tdap|td|tetanus)\b/i,
+    tool: "list_immunizations",
+    render: (data) => renderImmunizations(data as ImmunizationHistory),
+  },
   {
     pattern: /\b(med|meds|medication|medications|drug|drugs|prescri\w*|taking)\b/i,
     tool: "list_medications",
@@ -155,8 +167,22 @@ function renderOverview(data: unknown): string {
     `- **Active medications:** ${overview.activeMedicationCount}`,
     `- **Visits on file:** ${overview.encounterCount}`,
     "",
-    "_Try asking about medications, allergies, lab results, vitals, visits, or notes._",
+    "_Try asking about medications, allergies, vaccines, lab results, vitals, visits, or notes._",
   ].join("\n");
+}
+
+function renderMedicationSafety(safety: MedicationSafety): string {
+  const lines = [`**Medication safety alerts — ${safety.label}**`];
+  if (safety.message) lines.push(safety.message);
+  for (const { reason, medications, gfr, sources } of safety.alerts) {
+    const lab = gfr ? ` GFR: ${gfr.value} ${gfr.unit} [Lab · ${gfr.date}].` : "";
+    const citations = sources.map(({ title, url }) => `[${title}](${url})`).join("; ");
+    lines.push(
+      `- ${reason} ${medications.join("; ")} [Medication list].${lab} EU source: ${citations}`,
+    );
+  }
+  for (const gap of safety.notEvaluated) lines.push(`- Not evaluated: ${gap}`);
+  return lines.join("\n");
 }
 
 function renderMedications(medications: MedicationItem[]): string {
@@ -176,6 +202,24 @@ function renderAllergies(data: AllergyItem[] | { message: string }): string {
       (allergy.criticality ? ` (${allergy.criticality} criticality)` : ""),
   );
   return ["**Allergies**", ...lines].join("\n");
+}
+
+function renderImmunizations(data: ImmunizationHistory): string {
+  const limitation = "Other vaccines' due dates are not assessed by this tool.";
+  if ("message" in data) {
+    return `**Immunizations:** ${data.message} Overdue status cannot be determined from the chart.`;
+  }
+  const lines = data.immunizations.map(
+    ({ name, date, dateText }) =>
+      `- **${name}** — ${date ? day(date) : (dateText ?? "date not recorded")}`,
+  );
+  const { summary, guidance } = data.routineTetanusBooster;
+  return [
+    "**Recorded immunizations**",
+    ...lines,
+    "",
+    `**Routine adult tetanus booster:** ${summary} [CDC guidance](${guidance}). ${limitation}`,
+  ].join("\n");
 }
 
 function renderConditions(conditions: ConditionItem[]): string {

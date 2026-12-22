@@ -1,17 +1,67 @@
 import { z } from "zod";
+import type { ImmunizationItem } from "../../shared/types";
 import {
   toAllergies,
   toConditions,
   toDemographics,
   toEncounters,
+  toImmunizations,
+  toMedicationSafety,
   toMedications,
   toNotes,
   toObservationSeries,
 } from "../fhir/chart";
+import { ageOn } from "../fhir/format";
 import type { PatientRecord } from "../fhir/patientRecord";
 
 export interface ChartToolContext {
   today: Date;
+}
+
+export type ImmunizationHistory =
+  | { message: string }
+  | {
+      immunizations: Pick<ImmunizationItem, "name" | "date" | "dateText">[];
+      routineTetanusBooster: { summary: string; guidance: string };
+    };
+
+const TETANUS_GUIDANCE = "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html";
+
+function routineTetanusBoosterSummary(
+  immunizations: ImmunizationItem[],
+  birthDate: string | undefined,
+  today: Date,
+): string {
+  const age = birthDate ? ageOn(birthDate, today) : NaN;
+  if (!Number.isFinite(age) || age < 19) {
+    return "Not assessed: this routine booster check only applies to adults aged 19 or older.";
+  }
+
+  const todayDate = today.toISOString().slice(0, 10);
+  const doses = immunizations.filter(({ isTd, isTdap }) => isTd || isTdap);
+  const dates = doses.map(({ date }) => date?.slice(0, 10));
+  const datedDoses = dates.filter(
+    (date): date is string =>
+      date !== undefined &&
+      /^\d{4}-\d{2}-\d{2}$/.test(date) &&
+      Number.isFinite(Date.parse(date)) &&
+      date <= todayDate,
+  );
+  const latest = datedDoses.sort().at(-1);
+  if (!latest || datedDoses.length !== doses.length) {
+    return "Cannot assess the routine Td/Tdap booster interval from the available dose dates.";
+  }
+
+  const due = new Date(latest);
+  due.setUTCFullYear(due.getUTCFullYear() + 10);
+  const dueDate = due.toISOString().slice(0, 10);
+  const timing =
+    todayDate > dueDate
+      ? "Potentially overdue"
+      : todayDate === dueDate
+        ? "Potentially due today"
+        : "Not yet due by the routine 10-year interval";
+  return `${timing}: latest recorded Td/Tdap dose ${latest}; 10-year mark ${dueDate}. This assumes the primary series is complete and does not assess pregnancy, wound care, or catch-up needs.`;
 }
 
 /**
@@ -76,6 +126,14 @@ export const chartTools: ChartTool[] = [
       toConditions(record).filter((condition) => status === "all" || condition.status === "active"),
   }),
   defineChartTool({
+    name: "list_medication_safety_alerts",
+    description:
+      "Read this chart's EU medication training alerts, supporting evidence, product references and unevaluated checks. Not a complete safety review.",
+    activityLabel: "Checking medication safety alerts",
+    parameters: z.object({}),
+    run: (record, _args, { today }) => toMedicationSafety(record, today),
+  }),
+  defineChartTool({
     name: "list_medications",
     description:
       "List the patient's medications with dosage instructions, prescriber, and status. Includes patient-reported over-the-counter medications.",
@@ -96,6 +154,24 @@ export const chartTools: ChartTool[] = [
       return allergies.length > 0
         ? allergies
         : { message: "No allergies are recorded for this patient." };
+    },
+  }),
+  defineChartTool({
+    name: "list_immunizations",
+    description:
+      "List recorded vaccine doses and dates, newest first. Also screens for a potentially overdue routine adult Td/Tdap booster; does not determine whether other vaccines are due.",
+    activityLabel: "Checking immunizations",
+    parameters: z.object({}),
+    run: (record, _args, { today }): ImmunizationHistory => {
+      const immunizations = toImmunizations(record);
+      if (immunizations.length === 0) return { message: "No immunizations recorded." };
+      return {
+        immunizations: immunizations.map(({ name, date, dateText }) => ({ name, date, dateText })),
+        routineTetanusBooster: {
+          summary: routineTetanusBoosterSummary(immunizations, record.patient.birthDate, today),
+          guidance: TETANUS_GUIDANCE,
+        },
+      };
     },
   }),
   defineChartTool({

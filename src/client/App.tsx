@@ -4,6 +4,7 @@ import { fetchAssistantStatus, fetchPatientChart, fetchPatients } from "./api";
 import { ChatPanel } from "./components/ChatPanel";
 import { ChartView } from "./components/chart/ChartView";
 import { Header } from "./components/Header";
+import { MedicationSafetyBanner } from "./components/MedicationSafetyBanner";
 import { PatientBanner } from "./components/PatientBanner";
 import { PatientList } from "./components/PatientList";
 
@@ -75,6 +76,7 @@ export function App() {
           {current ? (
             <>
               <PatientBanner patient={current.patient} allergies={current.allergies} />
+              <MedicationSafetyBanner safety={current.medicationSafety} />
               <ChartView chart={current} />
             </>
           ) : (

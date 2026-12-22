@@ -37,6 +37,20 @@ describe("DemoAssistant", () => {
     expect(text).toContain("**Hemoglobin A1c:** 6.9% (2025-06-01) → 8.2% (2026-11-01) ⚠️ high");
   });
 
+  it("uses the immunizations tool for vaccine questions without guessing overdue status", async () => {
+    const { events, text } = await ask(
+      "What is her vaccine history, and are any boosters overdue?",
+    );
+
+    expect(events[0]).toEqual({
+      type: "tool",
+      name: "list_immunizations",
+      label: "Checking immunizations",
+    });
+    expect(text).toContain("**Influenza vaccine** — 2025-10-01");
+    expect(text).toContain("Cannot assess the routine Td/Tdap booster interval");
+  });
+
   it("can answer several topics in one question", async () => {
     const { events } = await ask("What are her vitals and allergies?");
     const tools = events.flatMap((event) => (event.type === "tool" ? [event.name] : []));

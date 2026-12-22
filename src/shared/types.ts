@@ -86,6 +86,15 @@ export interface EncounterItem {
   reason?: string;
 }
 
+export interface ImmunizationItem {
+  id: string;
+  name: string;
+  isTdap: boolean;
+  isTd: boolean;
+  date?: string;
+  dateText?: string;
+}
+
 export interface NoteItem {
   id: string;
   title: string;
@@ -95,7 +104,23 @@ export interface NoteItem {
   text: string;
 }
 
+export interface MedicationSafetyAlert {
+  rule: "nsaid-anticoagulant" | "metformin-gfr";
+  reason: string;
+  medications: string[];
+  gfr?: { value: number; date: string; unit: "mL/min" };
+  sources: { title: string; url: string; reviewed: string }[];
+}
+
+export interface MedicationSafety {
+  label: string;
+  alerts: MedicationSafetyAlert[];
+  notEvaluated: string[];
+  message?: string;
+}
+
 export interface PatientChart {
+  medicationSafety: MedicationSafety;
   patient: PatientDemographics;
   conditions: ConditionItem[];
   medications: MedicationItem[];
@@ -103,6 +128,7 @@ export interface PatientChart {
   vitals: ObservationSeries[];
   labs: ObservationSeries[];
   encounters: EncounterItem[];
+  immunizations: ImmunizationItem[];
   notes: NoteItem[];
 }
 

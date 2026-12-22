@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { TODAY, testRecord } from "../test/fixtures";
 import {
+  toImmunizations,
   toMedications,
   toNotes,
   toObservationSeries,
@@ -60,6 +61,85 @@ describe("chart mapping", () => {
     });
     expect(a1c?.points.at(-1)).toMatchObject({ display: "8.2%", interpretation: "high" });
     expect(chart.vitals.map((series) => series.name)).toEqual(["Blood pressure"]);
+  });
+
+  it("lists vaccine administrations newest first, with free-text dates last", () => {
+    const record = testRecord();
+    const patient = { reference: "Patient/test-patient" };
+    record.immunizations.push(
+      {
+        resourceType: "Immunization",
+        id: "boostrix",
+        status: "completed",
+        vaccineCode: {
+          coding: [{ system: "http://hl7.org/fhir/sid/cvx", code: "115", display: "Boostrix" }],
+        },
+        patient,
+        occurrenceDateTime: "2025-10-01T22:00:00-07:00",
+      },
+      {
+        resourceType: "Immunization",
+        id: "tetanus",
+        status: "completed",
+        vaccineCode: { text: "Tetanus vaccine" },
+        patient,
+        occurrenceDateTime: "2025-10-02T03:00:00Z",
+      },
+      {
+        resourceType: "Immunization",
+        id: "mmr",
+        status: "completed",
+        vaccineCode: { text: "MMR vaccine" },
+        patient,
+        occurrenceString: "During childhood",
+      },
+      {
+        resourceType: "Immunization",
+        status: "not-done",
+        vaccineCode: { text: "Pneumococcal vaccine" },
+        patient,
+        occurrenceDateTime: "2025-10-03",
+      },
+    );
+
+    expect(toPatientChart(record, TODAY).immunizations).toEqual([
+      {
+        id: "boostrix",
+        name: "Boostrix",
+        isTdap: true,
+        isTd: false,
+        date: "2025-10-01T22:00:00-07:00",
+      },
+      {
+        id: "tetanus",
+        name: "Tetanus vaccine",
+        isTdap: false,
+        isTd: false,
+        date: "2025-10-02T03:00:00Z",
+      },
+      {
+        id: "test-patient-imm-1",
+        name: "Influenza vaccine",
+        isTdap: false,
+        isTd: false,
+        date: "2025-10-01",
+      },
+      { id: "mmr", name: "MMR vaccine", isTdap: false, isTd: false, dateText: "During childhood" },
+    ]);
+  });
+
+  it("recognizes a Tdap name when the record has no CVX code", () => {
+    const record = testRecord();
+    record.immunizations = record.immunizations.map((immunization) => ({
+      ...immunization,
+      vaccineCode: { text: "Tdap booster" },
+    }));
+
+    expect(toImmunizations(record)[0]).toMatchObject({ isTdap: true });
+  });
+
+  it("returns no immunizations when none are recorded", () => {
+    expect(toImmunizations({ ...testRecord(), immunizations: [] })).toEqual([]);
   });
 
   it("decodes base64 clinical notes", () => {

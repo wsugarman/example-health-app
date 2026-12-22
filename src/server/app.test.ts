@@ -2,6 +2,7 @@ import path from "node:path";
 import request from "supertest";
 import { describe, expect, it } from "vitest";
 import type { ChatStreamEvent } from "../shared/types";
+import { findChartTool } from "./ai/chartTools";
 import { DemoAssistant } from "./ai/demoAssistant";
 import { createApp } from "./app";
 import { PatientRepository } from "./fhir/patientRepository";
@@ -96,6 +97,45 @@ describe("API", () => {
 });
 
 describe("bundled patient data", () => {
+  it("shares the same EU alerts between the chart, tool and demo chat", async () => {
+    const repository = await PatientRepository.loadFromDirectory(path.resolve("data/patients"));
+    const app = createApp({
+      repository,
+      assistant: new DemoAssistant({ now: () => TODAY }),
+      now: () => TODAY,
+    });
+    const tool = findChartTool("list_medication_safety_alerts")!;
+    for (const id of [
+      "eleanor-whitfield",
+      "maria-santos",
+      "daniel-kim",
+      "james-okafor",
+      "priya-raman",
+    ]) {
+      const { body } = await request(app).get(`/api/patients/${id}`).expect(200);
+      expect(body.medicationSafety).toEqual(tool.run(repository.get(id)!, {}, { today: TODAY }));
+      expect(body.medicationSafety.alerts).toHaveLength(id === "eleanor-whitfield" ? 1 : 0);
+      if (id === "maria-santos")
+        expect(body.medicationSafety.notEvaluated[0]).toContain("Indexed eGFR");
+    }
+    const response = await request(app)
+      .post("/api/patients/eleanor-whitfield/chat")
+      .send({
+        message: "Are there any medication safety concerns?",
+        conversationId: "training-alerts",
+      })
+      .expect(200);
+    const events = parseEvents(response.text);
+    expect(events).toContainEqual(
+      expect.objectContaining({ type: "tool", name: "list_medication_safety_alerts" }),
+    );
+    const reply = events.find((event) => event.type === "message")?.text;
+    expect(reply).toContain("Training examples, not clinical guidance");
+    expect(reply).toContain("EMA Eliquis");
+    expect(reply).toContain("patient-reported");
+    expect(reply).toContain("bleeding risk");
+  });
+
   it("loads every bundle in data/patients and maps it to a chart", async () => {
     const repository = await PatientRepository.loadFromDirectory(path.resolve("data/patients"));
     const app = createApp({ repository, assistant: new DemoAssistant() });

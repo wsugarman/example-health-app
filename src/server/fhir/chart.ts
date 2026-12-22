@@ -3,6 +3,7 @@ import type {
   AllergyItem,
   ConditionItem,
   EncounterItem,
+  ImmunizationItem,
   MedicationItem,
   NoteItem,
   ObservationPoint,
@@ -22,8 +23,12 @@ import {
   referenceRangeText,
 } from "./format";
 import type { PatientRecord } from "./patientRecord";
+import { evaluateMedicationSafety } from "./medicationSafety";
 
 const LOINC = "http://loinc.org";
+const CVX = "http://hl7.org/fhir/sid/cvx";
+const TDAP_CVX_CODE = "115";
+const TD_CVX_CODES = new Set(["09", "113", "138", "139", "196"]);
 const BLOOD_PRESSURE_PANEL = "85354-9";
 const SYSTOLIC = "8480-6";
 const DIASTOLIC = "8462-4";
@@ -209,16 +214,49 @@ export function toNotes(record: PatientRecord): NoteItem[] {
     .sort((a, b) => descending(a.date, b.date));
 }
 
+export function toImmunizations(record: PatientRecord): ImmunizationItem[] {
+  const dateOrder = (date: string | undefined) => {
+    const time = Date.parse(date ?? "");
+    return Number.isNaN(time) ? Number.MIN_SAFE_INTEGER : time;
+  };
+  return record.immunizations
+    .filter((immunization) => immunization.status === "completed")
+    .map((immunization): ImmunizationItem => {
+      const name = conceptText(immunization.vaccineCode, "Unknown vaccine");
+      const cvx = conceptCode(immunization.vaccineCode, CVX);
+      return {
+        id: immunization.id ?? "",
+        name,
+        isTdap: cvx ? cvx === TDAP_CVX_CODE : /\bTdap\b/i.test(name),
+        isTd: cvx ? TD_CVX_CODES.has(cvx) : /\bTd\b/i.test(name),
+        date: immunization.occurrenceDateTime,
+        dateText: immunization.occurrenceString,
+      };
+    })
+    .sort((a, b) => dateOrder(b.date) - dateOrder(a.date));
+}
+
+export function toMedicationSafety(
+  record: PatientRecord,
+  today: Date,
+  medications = toMedications(record),
+) {
+  return evaluateMedicationSafety(record, medications, today);
+}
+
 export function toPatientChart(record: PatientRecord, today = new Date()): PatientChart {
   const observations = toObservationSeries(record);
+  const medications = toMedications(record);
   return {
     patient: toDemographics(record, today),
     conditions: toConditions(record),
-    medications: toMedications(record),
+    medications,
+    medicationSafety: toMedicationSafety(record, today, medications),
     allergies: toAllergies(record),
     vitals: observations.filter((series) => series.category === "vital-signs"),
     labs: observations.filter((series) => series.category === "laboratory"),
     encounters: toEncounters(record),
+    immunizations: toImmunizations(record),
     notes: toNotes(record),
   };
 }

@@ -13,7 +13,7 @@ export function PatientBanner({ patient, allergies }: PatientBannerProps) {
         {initials(patient.name)}
       </span>
       <div className="patient-banner-main">
-        <h2>{patient.name}</h2>
+        <h2 className="patient-name">{patient.name}</h2>
         <p className="patient-banner-facts">
           {patient.age} y · {capitalize(patient.gender)} · DOB {formatDate(patient.birthDate)} · MRN{" "}
           {patient.mrn}

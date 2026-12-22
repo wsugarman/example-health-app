@@ -212,6 +212,10 @@ button:disabled {
   color: var(--color-muted);
 }
 
+.patient-name {
+  text-transform: uppercase;
+}
+
 .patient-item-problems {
   white-space: nowrap;
   overflow: hidden;
@@ -260,6 +264,29 @@ button:disabled {
   padding: 10px 14px;
   border-radius: var(--radius);
   margin-bottom: 12px;
+}
+
+.medication-safety {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-left: 5px solid var(--color-warning);
+  border-radius: var(--radius);
+  background: var(--color-warning-soft);
+  overflow-wrap: anywhere;
+}
+
+.medication-safety h2 {
+  color: var(--color-warning);
+  font-size: 17px;
+}
+
+.medication-safety ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.medication-safety li {
+  margin-top: 8px;
 }
 
 .patient-banner {
@@ -367,6 +394,37 @@ button:disabled {
 
 .card-body {
   padding: 12px 16px;
+}
+
+.card-danger {
+  background: var(--color-danger-soft);
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+.card-danger .card-header {
+  border-color: var(--color-danger);
+}
+
+.card-danger .card-header h3 {
+  color: inherit;
+}
+
+.card-notice {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-tdap-missing {
+    animation: tdap-alert 1.4s ease-in-out 3;
+  }
+}
+
+@keyframes tdap-alert {
+  50% {
+    box-shadow: 0 0 0 3px var(--color-danger);
+  }
 }
 
 .card details {

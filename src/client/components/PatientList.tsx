@@ -41,7 +41,7 @@ export function PatientList({ patients, selectedId, onSelect }: PatientListProps
                 {initials(patient.name)}
               </span>
               <span className="patient-item-text">
-                <strong>{patient.name}</strong>
+                <strong className="patient-name">{patient.name}</strong>
                 <span>
                   {patient.age} y · {capitalize(patient.gender)} · {patient.mrn}
                 </span>

@@ -141,7 +141,9 @@ export function ChatPanel({ patient, assistant }: ChatPanelProps) {
       <header className="chat-header">
         <div>
           <h2>{isDemo ? "Chart assistant (demo)" : "Ask Copilot"}</h2>
-          <p>About {patient.name}&apos;s chart</p>
+          <p>
+            About <span className="patient-name">{patient.name}</span>&apos;s chart
+          </p>
         </div>
         <button
           type="button"

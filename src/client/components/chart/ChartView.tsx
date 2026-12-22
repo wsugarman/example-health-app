@@ -1,5 +1,6 @@
 import type { PatientChart } from "../../../shared/types";
 import { EncountersCard } from "./EncountersCard";
+import { ImmunizationsCard } from "./ImmunizationsCard";
 import { LabsCard } from "./LabsCard";
 import { MedicationsCard } from "./MedicationsCard";
 import { NotesCard } from "./NotesCard";
@@ -10,8 +11,9 @@ import { VitalsCard } from "./VitalsCard";
 export function ChartView({ chart }: { chart: PatientChart }) {
   return (
     <div className="chart-grid">
-      <ProblemsCard conditions={chart.conditions} />
       <MedicationsCard medications={chart.medications} />
+      <ImmunizationsCard immunizations={chart.immunizations} />
+      <ProblemsCard conditions={chart.conditions} />
       <VitalsCard vitals={chart.vitals} />
       <EncountersCard encounters={chart.encounters} />
       <LabsCard labs={chart.labs} />

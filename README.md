@@ -97,6 +97,26 @@ sequenceDiagram
 Each patient is one FHIR `Bundle` in [`data/patients/`](data/patients). Some data, such as
 immunizations, is in the FHIR files but not yet shown in the app. That's on purpose, for the lab.
 
+### Medication safety alerts
+
+**Training examples, not clinical guidance.** The chart and both chat modes share two limited
+adult checks. Ask “Are there any medication safety concerns?” in a new conversation. Eleanor's
+active list includes patient-reported ibuprofen and apixaban. A banner flags possible bleeding
+risk if taken together, not proof of concurrent use.
+
+- Oral NSAIDs (ibuprofen, naproxen, diclofenac, celecoxib and meloxicam) with
+  [apixaban](https://www.ema.europa.eu/en/documents/product-information/eliquis-epar-product-information_en.pdf),
+  [rivaroxaban](https://www.ema.europa.eu/en/documents/product-information/xarelto-epar-product-information_en.pdf)
+  or [edoxaban](https://www.ema.europa.eu/en/documents/product-information/lixiana-epar-product-information_en.pdf).
+- [Metformin](https://www.ema.europa.eu/en/documents/referral/metformin-article-31-referral-annex-iii_en.pdf)
+  with absolute GFR below 30 mL/min, or from 30 to below 45 with a confirmed dose above 1,000 mg/day.
+  The latest result is used regardless of age. Unlike the simplified lab exercise, this check does
+  not substitute Maria's indexed eGFR for an absolute GFR. Ask in chat to see why it wasn't evaluated.
+
+The rules recognize a limited set of generic tablet and capsule names, not every product or
+schedule. No banner means no match, **not** a guarantee of safety. The rules and EU references
+are maintained in `src/server/fhir/medicationSafety.ts`; no external lookup runs at chart time.
+
 ## Project structure
 
 ```text
